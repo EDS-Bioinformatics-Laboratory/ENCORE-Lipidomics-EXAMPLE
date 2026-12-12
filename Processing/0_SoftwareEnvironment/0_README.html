@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+	<meta charset="utf-8">
+	
+<title>DEV-EncoreBarth &mdash; Introduction</title>
+<link rel="icon" type="image/x-icon" href="../Pipeline/Code/.htmlconf/img/biolab.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <!-- <script src="script.js"></script> -->
+    <style>
+     * {
+	 box-sizing: border-box;
+     }
+     /* images */
+     .column {
+	 float: left;
+	 width: 50%;
+	 padding: 5px;
+     }
+
+     /* Clearfix (clear floats) */
+     .row::after {
+	 content: "";
+	 clear: both;
+	 display: table;
+     }
+    </style>
+  </head>
+  <body>
+      <header class="navbar navbar-expand-lg bd-navbar sticky-top bg-primary">
+	
+	<nav class="navbar navbar-expand-lg bg-primary container-xxl" data-bs-theme="dark">
+	<a class="navbar-brand" href="#">DEV-EncoreBarth</a>
+	<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+	    <span class="navbar-toggler-icon"></span>
+	</button>
+	<div class="collapse navbar-collapse" id="navbarNavDropdown">
+	    <ul class="navbar-nav">
+		<li class="nav-item">
+		    <a aria-current="page" href="../../0_PROJECT.html" class="nav-link">Home</a>
+		</li>
+		<li class="nav-item">
+		    <a href="../../Data/0_README.html" class="nav-link">Data</a>
+		</li>
+		<li class="nav-item">
+		    <a href="../../Processing/0_SoftwareEnvironment/0_README.html" class="nav-link">Software Environment</a>
+		</li>
+		 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Lipids Pipeline</a>
+<ul class='dropdown-menu'>
+<li> <a href='../../Processing/Pipeline/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../../Processing/Pipeline/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../../Processing/Pipeline/Settings/0_README.html'  class='dropdown-item'>Settings</a></li>
+<li> <a href='../../Processing/Pipeline/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+ 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Preprocessing</a>
+<ul class='dropdown-menu'>
+<li> <a href='../../Processing/PreProcessing/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../../Processing/PreProcessing/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../../Processing/PreProcessing/Results/0_README.html'  class='dropdown-item'>Results</a></li>
+<li> <a href='../../Processing/PreProcessing/Settings/0_README.html'  class='dropdown-item'>Settings</a></li>
+<li> <a href='../../Processing/PreProcessing/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+ 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Annotation</a>
+<ul class='dropdown-menu'>
+<li> <a href='../../Processing/Annotation/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../../Processing/Annotation/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../../Processing/Annotation/Results/0_README.html'  class='dropdown-item'>Results</a></li>
+<li> <a href='../../Processing/Annotation/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+ 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Statistics</a>
+<ul class='dropdown-menu'>
+<li> <a href='../../Processing/Statistics/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../../Processing/Statistics/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../../Processing/Statistics/Results/0_README.html'  class='dropdown-item'>Results</a></li>
+<li> <a href='../../Processing/Statistics/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+
+	    </ul>
+	</div>
+	</nav>
+	<!-- BREADCRUMBS 
+	<nav data-mdb-navbar-init class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+	<nav aria-label="breadcrumb">
+	    <ol class="breadcrumb p-0 bg-body-tertiary rounded-0">
+		
+	    </ol>
+	</nav>
+    </div>
+	</nav>
+	BREADCRUMBS -->
+</header>
+
+      <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+	  <symbol id="house-door-fill" viewBox="0 0 16 16">
+	      <path d="M6.5 14.5v-3.505c0-.245.25-.495.5-.495h2c.25 0 .5.25.5.5v3.5a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5z"/>
+	  </symbol>
+      </svg>
+      <div class="container-xxl">
+	  <!-- page content START -->
+
+<!-- HEADERBLOCK --><!-- HEADERBLOCK -->
+	  <h3>Hardware and Software</h3>
+	  See Results to see which part of the pipeline is run under which OS
+<!-- 
+	  Color indicates the operating system on which different
+	  parts are run <span class="text-white bg-primary"> Windows </span>,
+	  <span class="text-white bg-success"> Linux </span> and
+	  <span class="text-white bg-secondary"> Both </span>. -->
+	  <!-- WINDOWS -->	  <div class="card" style="width: 100%;">
+	      <details>
+		  <summary class="card-header">
+		      Windows (x86-64, Windows 11 x64 (build 26200))
+		  </summary>
+		  <div class="card-body">
+		  Computer: <code>PC-25-1946</code>
+		  
+		  <details>
+		      <summary>R/RStudio
+		      </summary>
+		      <pre>
+─ Session info ───────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.5.1 (2025-06-13 ucrt)
+ os       Windows 11 x64 (build 26200)
+ system   x86_64, mingw32
+ ui       RStudio
+ language (EN)
+ collate  English_United States.utf8
+ ctype    English_United States.utf8
+ tz       Europe/Amsterdam
+ date     2026-12-11
+ rstudio  2026.11.1+204 Montauk Daisy (desktop)
+ pandoc   3.10 @ C:/Program Files/RStudio/resources/app/bin/quarto/bin/tools/ (via rmarkdown)
+
+─ Packages ───────────────────────────────────────────────────────────────────
+ ! package              * version   date (UTC) lib source
+   abind                  1.4-8     2024-09-12 [2] CRAN (R 4.5.0)
+   affy                   1.86.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   affyio                 1.78.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   AnnotationFilter       1.32.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   askpass                1.2.1     2024-10-04 [2] CRAN (R 4.5.1)
+   Biobase              * 2.68.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   BiocBaseUtils          1.10.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   BiocGenerics         * 0.54.1    2025-10-12 [2] Bioconductor 3.21 (R 4.5.1)
+   BiocManager            1.30.26   2025-06-05 [2] CRAN (R 4.5.1)
+   BiocParallel         * 1.42.2    2025-09-14 [2] Bioconductor 3.21 (R 4.5.1)
+   bit                  * 4.6.0     2025-03-06 [2] CRAN (R 4.5.1)
+   bslib                  0.9.0     2025-01-30 [2] CRAN (R 4.5.1)
+   cachem                 1.1.0     2024-05-16 [2] CRAN (R 4.5.1)
+   cli                    3.6.5     2025-04-23 [2] CRAN (R 4.5.1)
+   clue                   0.3-66    2024-11-13 [2] CRAN (R 4.5.1)
+   cluster                2.1.8.1   2025-03-12 [2] CRAN (R 4.5.1)
+   codetools              0.2-20    2024-03-31 [2] CRAN (R 4.5.1)
+   colorspace             2.1-2     2025-09-22 [2] CRAN (R 4.5.1)
+   crayon                 1.5.3     2024-06-20 [2] CRAN (R 4.5.1)
+   data.table             1.17.8    2025-07-10 [2] CRAN (R 4.5.1)
+   DBI                    1.2.3     2024-06-02 [2] CRAN (R 4.5.1)
+   DelayedArray           0.34.1    2025-04-17 [2] Bioconductor 3.21 (R 4.5.0)
+   desc                   1.4.3     2023-12-10 [2] CRAN (R 4.5.1)
+   devtools             * 2.4.6     2025-10-03 [2] CRAN (R 4.5.1)
+   digest                 0.6.37    2024-08-19 [2] CRAN (R 4.5.1)
+   doParallel             1.0.17    2022-02-07 [2] CRAN (R 4.5.1)
+   dplyr                * 1.1.4     2023-11-17 [2] CRAN (R 4.5.1)
+   DT                   * 0.34.0    2025-09-02 [2] CRAN (R 4.5.1)
+   ellipsis               0.3.2     2021-04-29 [2] CRAN (R 4.5.1)
+   evaluate               1.0.5     2025-08-27 [2] CRAN (R 4.5.1)
+   farver                 2.1.2     2024-05-13 [2] CRAN (R 4.5.1)
+   fastmap                1.2.0     2024-05-15 [2] CRAN (R 4.5.1)
+   ff                   * 4.5.2     2025-01-13 [2] CRAN (R 4.5.1)
+   flextable            * 0.9.10    2025-08-24 [2] CRAN (R 4.5.1)
+   fontBitstreamVera      0.1.1     2017-02-01 [2] CRAN (R 4.5.0)
+   fontLiberation         0.1.0     2016-10-15 [2] CRAN (R 4.5.0)
+   fontquiver             0.2.1     2017-02-01 [2] CRAN (R 4.5.1)
+   forcats              * 1.0.1     2025-09-25 [2] CRAN (R 4.5.1)
+   foreach                1.5.2     2022-02-02 [2] CRAN (R 4.5.1)
+   fs                     1.6.6     2025-04-12 [2] CRAN (R 4.5.1)
+   gdtools                0.4.4     2025-10-06 [2] CRAN (R 4.5.1)
+   generics             * 0.1.4     2025-05-09 [2] CRAN (R 4.5.1)
+   GenomeInfoDb           1.44.3    2025-09-21 [2] Bioconductor 3.21 (R 4.5.1)
+   GenomeInfoDbData       1.2.14    2025-10-21 [2] Bioconductor
+   GenomicRanges          1.60.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   ggplot2              * 4.0.0     2025-09-11 [2] CRAN (R 4.5.1)
+   glue                   1.8.0     2024-09-30 [2] CRAN (R 4.5.1)
+   gtable                 0.3.6     2024-10-25 [2] CRAN (R 4.5.1)
+   hms                    1.1.4     2025-10-17 [2] CRAN (R 4.5.1)
+   htmltools              0.5.8.1   2024-04-04 [2] CRAN (R 4.5.1)
+   htmlwidgets            1.6.4     2023-12-06 [2] CRAN (R 4.5.1)
+   httpuv                 1.6.16    2025-04-16 [2] CRAN (R 4.5.1)
+   httr                   1.4.8     2026-02-13 [1] CRAN (R 4.5.3)
+   igraph                 2.2.0     2025-10-13 [2] CRAN (R 4.5.1)
+   impute                 1.82.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   IRanges                2.42.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   iterators              1.0.14    2022-02-05 [2] CRAN (R 4.5.1)
+   jquerylib              0.1.4     2021-04-26 [2] CRAN (R 4.5.1)
+   jsonlite               2.0.0     2025-03-27 [1] CRAN (R 4.5.3)
+   knitr                  1.50      2025-03-16 [2] CRAN (R 4.5.1)
+   later                  1.4.4     2025-08-27 [2] CRAN (R 4.5.1)
+   lattice                0.22-7    2025-04-02 [2] CRAN (R 4.5.1)
+   lazyeval               0.2.2     2019-03-15 [2] CRAN (R 4.5.1)
+   lifecycle              1.0.4     2023-11-07 [2] CRAN (R 4.5.1)
+   limma                  3.64.3    2025-07-31 [2] Bioconductor 3.21 (R 4.5.1)
+   lipidsencore         * 0.1.0     &lt;NA&gt;  (Processing/Pipeline/Code/lipidsencore, loaded from source)
+   lubridate            * 1.9.4     2024-12-08 [2] CRAN (R 4.5.1)
+   magrittr               2.0.4     2025-09-12 [2] CRAN (R 4.5.1)
+   MALDIquant             1.22.3    2024-08-19 [2] CRAN (R 4.5.1)
+   MASS                   7.3-65    2025-02-28 [2] CRAN (R 4.5.1)
+   MassSpecWavelet        1.74.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   Matrix                 1.7-4     2025-08-28 [2] CRAN (R 4.5.1)
+   MatrixGenerics         1.20.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   matrixStats            1.5.0     2025-01-07 [2] CRAN (R 4.5.1)
+   memoise                2.0.1     2021-11-26 [2] CRAN (R 4.5.1)
+   MetaboCoreUtils        1.16.1    2025-05-12 [2] Bioconductor 3.21 (R 4.5.0)
+   mime                   0.13      2025-03-17 [2] CRAN (R 4.5.0)
+   MsCoreUtils            1.20.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   MsExperiment           1.10.1    2025-06-05 [2] Bioconductor 3.21 (R 4.5.0)
+   MsFeatures             1.16.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   MSnbase              * 2.34.1    2025-05-08 [2] Bioconductor 3.21 (R 4.5.0)
+   MultiAssayExperiment   1.34.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   mzID                   1.46.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   mzR                  * 2.42.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   ncdf4                  1.24      2025-03-25 [2] CRAN (R 4.5.0)
+   officer              * 0.7.0     2025-09-03 [2] CRAN (R 4.5.1)
+   openssl                2.3.4     2025-09-30 [2] CRAN (R 4.5.1)
+   openxlsx2            * 1.24      2026-02-21 [2] CRAN (R 4.5.2)
+   otel                   0.2.0     2025-08-29 [2] CRAN (R 4.5.1)
+   pcaMethods             2.0.0     2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   pillar                 1.11.1    2025-09-17 [2] CRAN (R 4.5.1)
+   pkgbuild               1.4.8     2025-05-26 [2] CRAN (R 4.5.1)
+   pkgconfig              2.0.3     2019-09-22 [2] CRAN (R 4.5.1)
+   pkgload                1.4.1     2025-09-23 [2] CRAN (R 4.5.1)
+   plyr                   1.8.9     2023-10-02 [2] CRAN (R 4.5.1)
+   preprocessCore         1.70.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   prettyunits            1.2.0     2023-09-24 [2] CRAN (R 4.5.1)
+   progress               1.2.3     2023-12-06 [2] CRAN (R 4.5.1)
+   promises               1.4.0     2025-10-22 [2] CRAN (R 4.5.1)
+   ProtGenerics         * 1.40.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   PSMatch                1.12.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   purrr                * 1.1.0     2025-07-10 [2] CRAN (R 4.5.1)
+   QFeatures              1.18.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   R6                     2.6.1     2025-02-15 [2] CRAN (R 4.5.1)
+   ragg                   1.5.0     2025-09-02 [2] CRAN (R 4.5.1)
+   RColorBrewer           1.1-3     2022-04-03 [2] CRAN (R 4.5.0)
+   Rcpp                 * 1.1.0     2025-07-02 [2] CRAN (R 4.5.1)
+   readr                * 2.1.5     2024-01-10 [2] CRAN (R 4.5.1)
+   remotes                2.5.0     2024-03-17 [2] CRAN (R 4.5.1)
+   reshape2               1.4.4     2020-04-09 [2] CRAN (R 4.5.1)
+   rjson                * 0.2.23    2024-09-16 [2] CRAN (R 4.5.0)
+   rlang                  1.1.6     2025-04-11 [2] CRAN (R 4.5.1)
+   rmarkdown              2.30      2025-09-28 [2] CRAN (R 4.5.1)
+   roxygen2             * 7.3.3     2025-09-03 [2] CRAN (R 4.5.1)
+   rprojroot              2.1.1     2025-08-26 [2] CRAN (R 4.5.1)
+   rstudioapi           * 0.17.1    2024-10-22 [2] CRAN (R 4.5.1)
+   S4Arrays               1.8.1     2025-05-29 [2] Bioconductor 3.21 (R 4.5.0)
+   S4Vectors            * 0.46.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   S7                     0.2.0     2024-11-07 [2] CRAN (R 4.5.1)
+   sass                   0.4.10    2025-04-11 [2] CRAN (R 4.5.1)
+   scales                 1.4.0     2025-04-24 [2] CRAN (R 4.5.1)
+   sessioninfo            1.2.3     2025-02-05 [2] CRAN (R 4.5.1)
+   shiny                * 1.11.1    2025-07-03 [2] CRAN (R 4.5.1)
+   shinyalert           * 3.1.0     2024-04-27 [2] CRAN (R 4.5.1)
+   shinybusy            * 0.3.3     2024-03-09 [2] CRAN (R 4.5.1)
+   shinyFiles           * 0.9.3     2022-08-19 [2] CRAN (R 4.5.1)
+   shinyWidgets         * 0.9.0     2025-02-21 [2] CRAN (R 4.5.1)
+   SparseArray            1.8.1     2025-07-21 [2] Bioconductor 3.21 (R 4.5.1)
+   Spectra                1.18.2    2025-05-22 [2] Bioconductor 3.21 (R 4.5.0)
+   statmod                1.5.1     2025-10-09 [2] CRAN (R 4.5.1)
+   stringi                1.8.7     2025-03-27 [2] CRAN (R 4.5.0)
+   stringr              * 1.5.2     2025-09-08 [2] CRAN (R 4.5.1)
+   SummarizedExperiment   1.38.1    2025-04-28 [2] Bioconductor 3.21 (R 4.5.0)
+   systemfonts            1.3.1     2025-10-01 [2] CRAN (R 4.5.1)
+   textshaping            1.0.4     2025-10-10 [2] CRAN (R 4.5.1)
+   tibble               * 3.3.0     2025-06-08 [2] CRAN (R 4.5.1)
+   tidyr                * 1.3.1     2024-01-24 [2] CRAN (R 4.5.1)
+   tidyselect             1.2.1     2024-03-11 [2] CRAN (R 4.5.1)
+   tidyverse            * 2.0.0     2023-02-22 [2] CRAN (R 4.5.1)
+   timechange             0.3.0     2024-01-18 [2] CRAN (R 4.5.1)
+   tzdb                   0.5.0     2025-03-15 [2] CRAN (R 4.5.1)
+   UCSC.utils             1.4.0     2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   usethis              * 3.2.1     2025-09-06 [1] CRAN (R 4.5.3)
+   uuid                   1.2-1     2024-07-29 [2] CRAN (R 4.5.0)
+   vctrs                  0.6.5     2023-12-01 [2] CRAN (R 4.5.1)
+   vsn                    3.76.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   withr                  3.0.2     2024-10-28 [2] CRAN (R 4.5.1)
+   xcms                 * 4.6.4     2025-09-17 [2] Bioconductor 3.21 (R 4.5.1)
+   xfun                   0.53      2025-08-19 [2] CRAN (R 4.5.1)
+   XML                    3.99-0.19 2025-08-22 [2] CRAN (R 4.5.1)
+   xml2                   1.4.0     2025-08-20 [2] CRAN (R 4.5.1)
+   xtable               * 1.8-4     2019-04-21 [2] CRAN (R 4.5.1)
+   XVector                0.48.0    2025-04-15 [2] Bioconductor 3.21 (R 4.5.0)
+   zip                    2.3.3     2025-05-13 [2] CRAN (R 4.5.1)
+
+ [1] C:/Users/P008913/AppData/Local/R/win-library/4.5
+ [2] C:/Program Files/R/R-4.5.1/library
+
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────
+		      </pre>
+		      <code>
+		      </code>
+		  </details>
+
+		  <!-- PROTEOWIZARD -->
+		  <details>
+		      <summary>Proteowizard (msconvert) (site: <a href="https://proteowizard.sourceforge.io/" target="_blank">https://proteowizard.sourceforge.io/</a>)
+		      </summary>
+		      <!-- PWRELEASE -->ProteoWizard release: 3.0.25300 (9f85b6b)<!-- PWRELEASE --><br>
+		      <!-- PWBUILD -->Build date: Oct 27 2025 06:59:19<!-- PWBUILD --><br>
+		      <code>
+			  <!-- PWRUN -->"C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o<!-- PWRUN -->
+		      </code>
+		  </details>
+<!-- PROTEOWIZARD -->
+		  </div>
+	      </details>
+	  </div>
+	  
+<!-- WINDOWS -->
+	  <!-- LINUX -->	  <div class="card" style="width: 100%;">
+	      <details>
+		  <summary class="card-header">
+		      Linux (x86_64, Ubuntu 26.04.1 LTS)
+		  </summary>
+		  <div class="card-body">
+		  Computer: HPC (Slurm), node <code>worker09.cluster</code>, 12 CPUs, 96 GB memory<br>
+		  Slurm job(s): <code>4143083</code><br>
+		  Apptainer image: <code>/net/beegfs/groups/cfm/sif/cfmbiolab_v01_bioconductor_3_24.sif</code>
+		  
+		  <details>
+		      <summary>R<!-- RSTUDIO --><!-- RSTUDIO -->
+		      </summary>
+		      <pre>
+─ Session info ───────────────────────────────────────────────────────────────
+ setting  value
+ version  R version 4.6.2 (2026-10-29)
+ os       Ubuntu 26.04.1 LTS
+ system   x86_64, linux-gnu
+ ui       X11
+ language (EN)
+ collate  en_US.UTF-8
+ ctype    en_US.UTF-8
+ tz       Etc/UTC
+ date     2026-12-11
+ pandoc   3.14 @ /usr/bin/ (via rmarkdown)
+ quarto   1.10.19 @ /usr/local/bin/quarto
+
+─ Packages ───────────────────────────────────────────────────────────────────
+ ! package              * version   date (UTC) lib source
+   abind                  1.4-8     2024-09-12 [1] RSPM (R 4.6.0)
+   affy                   1.92.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   affyio                 1.84.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   AnnotationFilter       1.38.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   askpass                1.2.1     2024-10-04 [1] RSPM (R 4.6.0)
+   Biobase              * 2.74.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   BiocGenerics         * 0.60.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   BiocManager            1.30.27   2025-11-14 [1] CRAN (R 4.6.2)
+   BiocParallel         * 1.48.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   bit                  * 4.6.0     2025-03-06 [1] RSPM (R 4.6.0)
+   bslib                  0.12.0    2026-08-04 [1] RSPM (R 4.6.0)
+   cachem                 1.1.0     2024-05-16 [1] RSPM (R 4.6.0)
+   Chromatograms          1.4.0     2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   cli                    3.6.6     2026-04-09 [1] RSPM (R 4.6.0)
+   clue                   0.3-68    2026-03-26 [1] RSPM (R 4.6.0)
+   cluster                2.1.8.3   2026-07-30 [2] CRAN (R 4.6.2)
+   codetools              0.2-20    2024-03-31 [2] CRAN (R 4.6.2)
+   crayon                 1.5.3     2024-06-20 [1] RSPM (R 4.6.0)
+   data.table             1.18.6.1  2026-08-24 [1] RSPM (R 4.6.0)
+   DBI                    1.3.0     2026-02-25 [1] RSPM (R 4.6.0)
+   DelayedArray           0.40.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   desc                   1.4.3     2023-12-10 [1] RSPM (R 4.6.0)
+   devtools             * 2.5.2     2026-04-30 [1] RSPM (R 4.6.0)
+   digest                 0.6.39    2025-11-19 [1] RSPM (R 4.6.0)
+   doParallel             1.0.17    2022-02-07 [1] RSPM (R 4.6.0)
+   dplyr                * 1.2.1     2026-04-03 [1] RSPM (R 4.6.0)
+   DT                   * 0.34.0    2025-09-02 [1] RSPM (R 4.6.0)
+   ellipsis               0.3.3     2026-04-04 [1] RSPM (R 4.6.0)
+   evaluate               1.0.5     2025-08-27 [1] RSPM (R 4.6.0)
+   farver                 2.1.2     2024-05-13 [1] RSPM (R 4.6.0)
+   fastmap                1.2.0     2024-05-15 [1] RSPM (R 4.6.0)
+   ff                   * 4.5.3     2026-07-22 [1] RSPM (R 4.6.0)
+   flextable            * 0.10.5    2026-11-19 [1] RSPM (R 4.6.0)
+   fontBitstreamVera      0.1.1     2017-02-01 [1] RSPM (R 4.6.0)
+   fontLiberation         0.1.0     2016-10-15 [1] RSPM (R 4.6.0)
+   fontquiver             0.2.1     2017-02-01 [1] RSPM (R 4.6.0)
+   forcats              * 1.0.1     2025-09-25 [1] RSPM (R 4.6.0)
+   foreach                1.5.2     2022-02-02 [1] RSPM (R 4.6.0)
+   fs                     2.1.0     2026-04-18 [1] RSPM (R 4.6.0)
+   gdtools                0.6.0     2026-11-13 [1] RSPM (R 4.6.0)
+   generics             * 0.1.4     2025-05-09 [1] RSPM (R 4.6.0)
+   GenomicRanges          1.66.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   ggplot2              * 4.0.4     2026-11-14 [1] RSPM (R 4.6.0)
+   glue                   1.8.1     2026-04-17 [1] RSPM (R 4.6.0)
+   gtable                 0.3.6     2024-10-25 [1] RSPM (R 4.6.0)
+   hms                    1.1.4     2025-10-17 [1] RSPM (R 4.6.0)
+   htmltools              0.5.9     2025-12-04 [1] RSPM (R 4.6.0)
+   htmlwidgets            1.6.4     2023-12-06 [1] RSPM (R 4.6.0)
+   httpuv                 1.6.17    2026-03-18 [1] RSPM (R 4.6.0)
+   igraph                 2.3.4     2026-09-30 [1] RSPM (R 4.6.0)
+   impute                 1.88.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   IRanges                2.48.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   iterators              1.0.14    2022-02-05 [1] RSPM (R 4.6.0)
+   jquerylib              0.1.4     2021-04-26 [1] RSPM (R 4.6.0)
+   jsonlite               2.0.0     2025-03-27 [1] RSPM (R 4.6.0)
+   knitr                  1.52      2026-09-06 [1] RSPM (R 4.6.0)
+   later                  1.4.8     2026-03-05 [1] RSPM (R 4.6.0)
+   lattice                0.23-1    2026-08-12 [2] CRAN (R 4.6.2)
+   lazyeval               0.2.3     2026-04-04 [1] RSPM (R 4.6.0)
+   lifecycle              1.0.5     2026-01-08 [1] RSPM (R 4.6.0)
+   limma                  4.0.0     2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   lipidsencore         * 0.1.0     &lt;NA&gt;  (Processing/Pipeline/Code/lipidsencore, loaded from source)
+   lubridate            * 1.9.5     2026-02-04 [1] RSPM (R 4.6.0)
+   magrittr               2.0.5     2026-04-04 [1] RSPM (R 4.6.0)
+   MALDIquant             1.22.3    2024-08-19 [1] RSPM (R 4.6.0)
+   MASS                   7.3-66    2026-07-15 [2] CRAN (R 4.6.2)
+   MassSpecWavelet        1.80.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   Matrix                 1.7-6     2026-07-25 [2] CRAN (R 4.6.2)
+   MatrixGenerics         1.26.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   matrixStats            1.5.0     2025-01-07 [1] RSPM (R 4.6.0)
+   memoise                2.0.1     2021-11-26 [1] RSPM (R 4.6.0)
+   MetaboCoreUtils        1.22.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   mime                   0.13      2025-03-17 [1] RSPM (R 4.6.0)
+   MsCoreUtils            1.26.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   MsExperiment           1.16.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   MsFeatures             1.22.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   MSnbase              * 2.40.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   MultiAssayExperiment   1.40.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   mzID                   1.52.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   mzR                  * 2.48.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   ncdf4                  1.24      2025-03-25 [1] RSPM (R 4.6.0)
+   officer              * 0.7.9     2026-11-18 [1] RSPM (R 4.6.0)
+   openssl                2.6.0     2026-11-17 [1] RSPM (R 4.6.0)
+   openxlsx2            * 1.31      2026-11-07 [1] RSPM (R 4.6.0)
+   otel                   0.3.0     2026-11-07 [1] RSPM (R 4.6.0)
+   pcaMethods             2.6.0     2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   pillar                 1.11.1    2025-09-17 [1] RSPM (R 4.6.0)
+   pkgbuild               1.4.8     2025-05-26 [1] RSPM (R 4.6.0)
+   pkgconfig              2.0.3     2019-09-22 [1] RSPM (R 4.6.0)
+   pkgload                1.5.3     2026-06-15 [1] RSPM (R 4.6.0)
+   plyr                   1.8.9     2023-10-02 [1] RSPM (R 4.6.0)
+   preprocessCore         1.76.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   prettyunits            1.2.0     2023-09-24 [1] RSPM (R 4.6.0)
+   progress               1.2.3     2023-12-06 [1] RSPM (R 4.6.0)
+   promises               1.5.0     2025-11-01 [1] RSPM (R 4.6.0)
+   ProtGenerics           1.46.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   PSMatch                1.18.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   PTMods                 1.2.0     2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   purrr                * 1.2.2     2026-04-10 [1] RSPM (R 4.6.0)
+   QFeatures              1.24.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   R6                     2.6.1     2025-02-15 [1] RSPM (R 4.6.0)
+   ragg                   1.5.2     2026-03-23 [1] RSPM (R 4.6.0)
+   RColorBrewer           1.1-3     2022-04-03 [1] RSPM (R 4.6.0)
+   Rcpp                 * 1.1.2     2026-07-05 [1] RSPM (R 4.6.0)
+   rdtools                0.1.0     2026-07-16 [1] RSPM (R 4.6.0)
+   readr                * 2.2.0     2026-02-19 [1] RSPM (R 4.6.0)
+   reshape2               1.4.5     2025-11-12 [1] RSPM (R 4.6.0)
+   rjson                * 0.2.23    2024-09-16 [1] RSPM (R 4.6.0)
+   rlang                  1.3.0     2026-07-05 [1] RSPM (R 4.6.0)
+   rmarkdown              2.32      2026-09-01 [1] RSPM (R 4.6.0)
+   roxygen2             * 8.1.1     2026-10-08 [1] RSPM (R 4.6.0)
+   rprojroot              2.1.1     2025-08-26 [1] RSPM (R 4.6.0)
+   rstudioapi           * 0.19.0    2026-06-11 [1] RSPM (R 4.6.0)
+   S4Arrays               1.14.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   S4Vectors            * 0.52.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   S7                     1.0.0     2026-11-19 [1] RSPM (R 4.6.0)
+   sass                   0.5.0     2026-11-20 [1] RSPM (R 4.6.0)
+   scales                 1.4.0     2025-04-24 [1] RSPM (R 4.6.0)
+   Seqinfo                1.4.0     2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   sessioninfo            1.2.4     2026-06-04 [1] RSPM (R 4.6.0)
+   shiny                * 1.15.0    2026-11-20 [1] RSPM (R 4.6.0)
+   shinyalert           * 3.1.0     2024-04-27 [1] RSPM (R 4.6.0)
+   shinybusy            * 0.3.3     2024-03-09 [1] RSPM (R 4.6.0)
+   shinyFiles           * 0.9.4     2026-11-14 [1] RSPM (R 4.6.0)
+   shinyWidgets         * 0.9.1     2026-03-09 [1] RSPM (R 4.6.0)
+   SparseArray            1.13.5    2026-11-13 [1] Bioconductor 3.24 (R 4.6.2)
+   Spectra                1.24.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   statmod                1.5.2     2026-05-17 [1] RSPM (R 4.6.0)
+   stringi                1.8.9     2026-08-04 [1] RSPM (R 4.6.0)
+   stringr              * 1.6.0     2025-11-04 [1] RSPM (R 4.6.0)
+   SummarizedExperiment   1.44.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   systemfonts            1.3.4     2026-11-21 [1] RSPM (R 4.6.0)
+   textshaping            1.1.0     2026-11-20 [1] RSPM (R 4.6.0)
+   tibble               * 3.3.1     2026-01-11 [1] RSPM (R 4.6.0)
+   tidyr                * 1.3.2     2025-12-19 [1] RSPM (R 4.6.0)
+   tidyselect             1.2.1     2024-03-11 [1] RSPM (R 4.6.0)
+   tidyverse            * 2.0.0     2023-02-22 [1] RSPM (R 4.6.0)
+   timechange             0.4.0     2026-01-29 [1] RSPM (R 4.6.0)
+   tzdb                   0.5.0     2025-03-15 [1] RSPM (R 4.6.0)
+   usethis              * 3.2.2     2026-09-10 [1] RSPM (R 4.6.0)
+   uuid                   1.2-2     2026-01-23 [1] RSPM (R 4.6.0)
+   vctrs                  0.7.3     2026-04-11 [1] RSPM (R 4.6.0)
+   vsn                    3.82.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   withr                  3.0.3     2026-06-19 [1] RSPM (R 4.6.0)
+   xcms                 * 4.12.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   xfun                   0.62      2026-10-16 [1] RSPM (R 4.6.0)
+   XML                    3.99-0.25 2026-09-27 [1] RSPM (R 4.6.0)
+   xml2                   1.6.0     2026-06-22 [1] RSPM (R 4.6.0)
+   xtable               * 1.8-8     2026-02-22 [1] RSPM (R 4.6.0)
+   XVector                0.54.0    2026-11-23 [1] Bioconductor 3.24 (R 4.6.2)
+   zip                    3.0.2     2026-08-04 [1] RSPM (R 4.6.0)
+
+ [1] /usr/local/lib/R/site-library
+ [2] /usr/local/lib/R/library
+
+ * ── Packages attached to the search path.
+
+──────────────────────────────────────────────────────────────────────────────
+		      </pre>
+		      <code>
+		      </code>
+		  </details>
+
+		  <!-- PROTEOWIZARD --><!-- PROTEOWIZARD -->
+		  </div>
+	      </details>
+	  </div>
+	  
+<!-- LINUX -->
+	  
+	    <div class="card" style="width: 100%;">
+		<details>
+		    <summary class="card-header">
+			Lipids Pipeline (<a href='https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-TEMPLATE.git' target='_blank'>
+			https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-TEMPLATE.git</a>)
+		    </summary>
+		    <div class="card-body">
+			<b>Latest Version: <code><!-- GITCOMMIT -->v2.1: 536690b314a7c8beefb977107bc44846fb3d8415 (Fri Dec 11 10:35:22 2026 +0100)<!-- GITCOMMIT --></code></b><br>
+			Versions used in this project (operating system, first used):
+
+<ul>
+<li> <code>v2.1</code> (Windows, 2026-12-11 10:50)</li>
+<li> <code>v2.1</code> (Linux, 2026-12-11 10:01)</li>
+</ul><br>
+			<h3>Git Log </h3>
+			<pre>
+<!-- GITLOG -->commit 536690b314a7c8beefb977107bc44846fb3d8415
+Author: Adrie Dane
+Date:   Fri Dec 11 10:35:22 2026 +0100
+
+    ENCORE Lipidomics Template v2.1
+    
+    Public start of the ENCORE-Lipidomics-TEMPLATE at version 2.1, the version
+    of the ENCORE support paper. The earlier history is kept in a private
+    repository.
+    
+    Changes against v2.1 of that history (commit bc791e9):
+    - Mass bins for peak grouping are computed in modified_xcmsfunctions_318.R
+      instead of loaded from RData files (identical values)
+    - Unused files removed: modifiedRcode_XCMS318/configDir_XCMS318.R,
+      modifiedRcode_XCMS318/modified_methods-xcmsRaw.R, lipidsencore/.RData
+    - users.tsv: the general e-mail address of the Core Facility Metabolomics
+    - README updated; LICENSE.md: link to xcms corrected<!-- GITLOG -->
+			</pre>
+		    </div>
+		</details>
+	    </div>
+<!-- FOOTERBLOCK --><!-- FOOTERBLOCK -->
+
+             <!-- page content END -->
+		    <footer class="pt-5 d-flex justify-content-between">
+			<span><small>
+			    <details>
+				<summary>Copyright &copy; 2024-2026
+				    <a href="https://cfmetabolomics.nl" target="_blank"
+				       rel="noopener noreferrer">Core Facility Metabolomics</a> and 
+				    <a href="https://bioinformaticslaboratory.eu" target="_blank"
+				       rel="noopener noreferrer">Bioinformatics Laboratory</a>.
+				    <!-- (<b>Lipidomics Pipeline</b> on <a href=" https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-TEMPLATE" target="_blank"
+					 rel="noopener noreferrer">GitHub</a>) -->
+				</summary>
+				<br>
+This File: <code>DEV-EncoreBarth/Processing/0_SoftwareEnvironment/0_README.html</code><br>
+			    </details>
+			</small></span>
+			<ul class="nav m-0">
+			    <li class="nav-item">
+				<a class="nav-link text-primary" href="#contact" data-bs-toggle='collapse'>Contact</a>
+				<div id="contact" class='collapse'>
+				    <small>
+					<b>Core Facility Metabolomics</b><br>F.M. Vaz<br>M. van Weeghel<br>
+					+31(0)20 566 1918<br>
+					<a href="../../not_in_demo.html?kind=email">metabolomics@amsterdamumc.nl</a>
+				    </small>
+				</div>
+			    </li>
+			</ul>
+
+		    </footer>
+
+	</div>
+  </body>
+</html>

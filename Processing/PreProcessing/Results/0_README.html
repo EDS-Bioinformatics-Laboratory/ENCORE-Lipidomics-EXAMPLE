@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+	<meta charset="utf-8">
+	
+<title>DEV-EncoreBarth &mdash; Results</title>
+<link rel="icon" type="image/x-icon" href="../../Pipeline/Code/.htmlconf/img/biolab.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <!-- <script src="script.js"></script> -->
+    <style>
+     * {
+	 box-sizing: border-box;
+     }
+     /* images */
+     .column {
+	 float: left;
+	 width: 50%;
+	 padding: 5px;
+     }
+
+     /* Clearfix (clear floats) */
+     .row::after {
+	 content: "";
+	 clear: both;
+	 display: table;
+     }
+    </style>
+  </head>
+  <body>
+      <header class="navbar navbar-expand-lg bd-navbar sticky-top bg-primary">
+	
+	<nav class="navbar navbar-expand-lg bg-primary container-xxl" data-bs-theme="dark">
+	<a class="navbar-brand" href="#">DEV-EncoreBarth</a>
+	<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+	    <span class="navbar-toggler-icon"></span>
+	</button>
+	<div class="collapse navbar-collapse" id="navbarNavDropdown">
+	    <ul class="navbar-nav">
+		<li class="nav-item">
+		    <a aria-current="page" href="../../../0_PROJECT.html" class="nav-link">Home</a>
+		</li>
+		<li class="nav-item">
+		    <a href="../../../Data/0_README.html" class="nav-link">Data</a>
+		</li>
+		<li class="nav-item">
+		    <a href="../../../Processing/0_SoftwareEnvironment/0_README.html" class="nav-link">Software Environment</a>
+		</li>
+		 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Lipids Pipeline</a>
+<ul class='dropdown-menu'>
+<li> <a href='../../../Processing/Pipeline/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../../../Processing/Pipeline/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../../../Processing/Pipeline/Settings/0_README.html'  class='dropdown-item'>Settings</a></li>
+<li> <a href='../../../Processing/Pipeline/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+ 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle active'>Preprocessing</a>
+<ul class='dropdown-menu'>
+<li> <a href='../../../Processing/PreProcessing/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../../../Processing/PreProcessing/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../../../Processing/PreProcessing/Results/0_README.html'  class='dropdown-item active'>Results</a></li>
+<li> <a href='../../../Processing/PreProcessing/Settings/0_README.html'  class='dropdown-item'>Settings</a></li>
+<li> <a href='../../../Processing/PreProcessing/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+ 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Annotation</a>
+<ul class='dropdown-menu'>
+<li> <a href='../../../Processing/Annotation/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../../../Processing/Annotation/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../../../Processing/Annotation/Results/0_README.html'  class='dropdown-item'>Results</a></li>
+<li> <a href='../../../Processing/Annotation/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+ 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Statistics</a>
+<ul class='dropdown-menu'>
+<li> <a href='../../../Processing/Statistics/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../../../Processing/Statistics/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../../../Processing/Statistics/Results/0_README.html'  class='dropdown-item'>Results</a></li>
+<li> <a href='../../../Processing/Statistics/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+
+	    </ul>
+	</div>
+	</nav>
+	<!-- BREADCRUMBS 
+	<nav data-mdb-navbar-init class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+	<nav aria-label="breadcrumb">
+	    <ol class="breadcrumb p-0 bg-body-tertiary rounded-0">
+		
+	    </ol>
+	</nav>
+    </div>
+	</nav>
+	BREADCRUMBS -->
+</header>
+
+      <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+	  <symbol id="house-door-fill" viewBox="0 0 16 16">
+	      <path d="M6.5 14.5v-3.505c0-.245.25-.495.5-.495h2c.25 0 .5.25.5.5v3.5a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5z"/>
+	  </symbol>
+      </svg>
+      <div class="container-xxl">
+	  <!-- page content START -->
+
+<!-- HEADERBLOCK --><!-- HEADERBLOCK -->
+
+	  <!-- MODES --><ul class='nav nav-underline'>
+<li class='nav-item'> <a aria-current='page' class='active nav-link' href=''>Results Index</a aria-current='page' class='active nav-link'></li class='nav-item'>
+<li class='nav-item'> <a class='nav-link' href='NP_Neg/0_README.html'>Normal Phase negative</a class='nav-link'></li class='nav-item'>
+<li class='nav-item'> <a class='nav-link' href='NP_Pos/0_README.html'>Normal Phase positive</a class='nav-link'></li class='nav-item'>
+<li class='nav-item'> <a class='nav-link' href='RP_Neg/0_README.html'>Reversed Phase negative</a class='nav-link'></li class='nav-item'>
+<li class='nav-item'> <a class='nav-link' href='RP_Pos/0_README.html'>Reversed Phase positive</a class='nav-link'></li class='nav-item'>
+</ul><!-- MODES -->
+<br>
+The preprocessing input dataset consists of
+112 measurements in
+4 modes (NP-, NP+, RP-, RP+) for
+28 samples
+from 5 sample groups (including QC and blank samples)<!-- ACTIVEFILTERS --><!-- ACTIVEFILTERS -->.<br>
+<br>
+
+<div class='container'> 
+    <table class="table table-sm">
+<caption>Table 1: DEV-EncoreBarth Barth Syndrome Cardiac Tissue LC-MS lipidomics dataset (no samples removed)</caption>
+<thead>
+<tr>
+<th scope="col">Group</th>
+<th scope="col">Samples</th>
+<th scope="col">NP-</th>
+<th scope="col">NP+</th>
+<th scope="col">RP-</th>
+<th scope="col">RP+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Group_01_Control</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Group_02_Barth</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Group_03_QC_pool</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Group_04_Blank_IS</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Group_05_Blank</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+
+
+	  <!-- 	  <h3>Results</h3> -->
+	  The result of preprocessing is a peakgroup list for each of the measurement modes.
+	  
+<br>In total 177304 peakgroups were identified.<br>
+
+
+<UL>
+<li> <a href="../../../not_in_demo.html?kind=peakgrouplist&amp;item=peakgrouplist_NP_Neg.txt">NP_Neg/peakgrouplist_NP_Neg.txt</a> - 18854 peak groups</li>
+<li> <a href="../../../not_in_demo.html?kind=peakgrouplist&amp;item=peakgrouplist_NP_Pos.txt">NP_Pos/peakgrouplist_NP_Pos.txt</a> - 31520 peak groups</li>
+<li> <a href="../../../not_in_demo.html?kind=peakgrouplist&amp;item=peakgrouplist_RP_Neg.txt">RP_Neg/peakgrouplist_RP_Neg.txt</a> - 46569 peak groups</li>
+<li> <a href="../../../not_in_demo.html?kind=peakgrouplist&amp;item=peakgrouplist_RP_Pos.txt">RP_Pos/peakgrouplist_RP_Pos.txt</a> - 80361 peak groups</li>
+</UL>
+
+
+	     <div class="card" style="width: 100%;">
+	      <details>
+		  <summary class="card-header">Run Log information &mdash; Run Time <!-- RUNTIME -->2.0<!-- RUNTIME --> hours
+		  </summary>
+		  <div class="container">
+		  Color indicates the operating system on which different
+		  parts are run <span class="text-primary"> Windows </span>,
+		  <span class="text-success"> Linux </span> and
+		  <span class="text-secondary"> Both </span>.
+		  <!-- MSCONVERT -->
+	  <details>
+	      <summary class="text-primary">
+		  Raw to mzML Conversion
+		  - Running Time: 3.1 mins
+	      </summary>
+	      <div class="container">
+		  Start Time: 2026-12-11 10:50:58<br>
+		  End Time: 2026-12-11 10:54:07<br>
+		  
+		  <details>
+		      <summary>Command line
+		      </summary>
+		      <pre>
+"C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0013.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0021.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0031.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0051.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0075.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0030.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0036.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0038.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0052.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0058.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0003.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0016.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0029.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0047.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0065.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0083.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0002.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0015.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0028.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0046.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0064.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0082.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0001.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0014.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0027.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0045.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0063.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Neg\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0081.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0096.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0104.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0114.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0134.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0158.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0113.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0119.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0121.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0135.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0141.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0086.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0099.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0112.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0130.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0148.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0166.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0085.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0098.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0111.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0129.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0147.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0165.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0084.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0097.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0110.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0128.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0146.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\NP_Pos\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230126_0164.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_013.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_021.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_031.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_051.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_075.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_030.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_036.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_038.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_052.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_058.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_003.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_016.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_029.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_047.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_065.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_083.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_002.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_015.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_028.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_046.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_064.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_082.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_001.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_014.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_027.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_045.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_063.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Neg\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_081.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_096.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_104.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_114.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_134.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_01_Control" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_158.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_113.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_119.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_121.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_135.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_02_Barth" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_141.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_086.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_099.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_112.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_130.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_148.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_03_QC_pool" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_166.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_085.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_098.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_111.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_129.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_147.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_04_Blank_IS" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_165.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_084.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_097.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_110.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_128.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_146.raw"
+ "C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe" --zlib --filter "peakPicking vendor msLevel=1-1" -o "D:\Lipidomics\DEV-EncoreBarth\Data\Processed\RP_Pos\Group_05_Blank" "L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\LIPIDS_20230131_164.raw"
+		      </pre>
+		  </details>
+	      </div>
+	  </details>
+<!-- MSCONVERT -->
+		  <!-- TICS -->
+	  <details>
+	      <summary class="text-primary">
+		  Create TIC Plots - Running Time: 2.1 mins
+	      </summary>
+	      <div class="container">
+		  Start Time: 2026-12-11 10:54:07<br>
+		  End Time: 2026-12-11 10:56:15<br>
+		  
+		  <details>
+		      <summary>Scan Mode Timings
+		      </summary>
+		      <pre>
+ NP_Neg - 27.6 secs 
+ NP_Pos - 30.8 secs 
+ RP_Neg - 31 secs 
+ RP_Pos - 34.3 secs 
+
+		      </pre>
+		  </details>
+	      </div>
+	  </details>
+<!-- TICS -->
+		  <!-- XCMS -->
+	  <details>
+	      <summary class="text-success">
+		  XCMS - Running Time: 1.9 hours
+	      </summary>
+	      <div class="container">
+		  Start Time: 2026-12-11 11:01:21<br>
+		  End Time: 2026-12-11 12:54:13<br>
+		  
+		  <details>
+		      <summary>Processing Step Timings
+		      </summary>
+		      <pre>
+NP_Neg
+ 1. Find Peaks - 9.5 mins 
+ 2. Retention Time Correction - not run (rtcorr is FALSE) 
+ 3. Peak Grouping - 53.6 secs 
+ 4. Peak Filling - 1 mins 
+ 5. Create List - 3.5 secs 
+NP_Pos
+ 1. Find Peaks - 20.7 mins 
+ 2. Retention Time Correction - not run (rtcorr is FALSE) 
+ 3. Peak Grouping - 1.7 mins 
+ 4. Peak Filling - 1.4 mins 
+ 5. Create List - 5.6 secs 
+RP_Neg
+ 1. Find Peaks - 23.1 mins 
+ 2. Retention Time Correction - not run (rtcorr is FALSE) 
+ 3. Peak Grouping - 2.4 mins 
+ 4. Peak Filling - 2.6 mins 
+ 5. Create List - 6.1 secs 
+RP_Pos
+ 1. Find Peaks - 40.2 mins 
+ 2. Retention Time Correction - not run (rtcorr is FALSE) 
+ 3. Peak Grouping - 4.1 mins 
+ 4. Peak Filling - 3.1 mins 
+ 5. Create List - 10.9 secs 
+
+		      </pre>
+		  </details>
+	      </div>
+	  </details>
+<!-- XCMS -->
+		  <!-- ISS -->
+	  <details>
+	      <summary class="text-success">
+		  Create IS Plots - Running Time: 4 mins
+	      </summary>
+	      <div class="container">
+		  Start Time: 2026-12-11 12:54:23<br>
+		  End Time: 2026-12-11 12:58:21<br>
+		  
+		  <details>
+		      <summary>Scan Mode Timings
+		      </summary>
+		      <pre>
+ NP_Neg - 55.4 secs 
+ NP_Pos - 59.7 secs 
+ RP_Neg - 1 mins 
+ RP_Pos - 1 mins 
+
+		      </pre>
+		  </details>
+	      </div>
+	  </details>
+<!-- ISS -->
+		  <!-- <iframe src="https://view.officeapps.live.com/op/embed.aspx?src=[24P1111_DEMO23P0103_PLA1A_Zoemba.pptx] width='100%'"> -->
+		  </div>
+	      </details>
+	  </div>
+	    <div class="card" style="width: 100%;">
+		<details>
+		    <summary class="card-header"><!--  text-bg-primary bg-opacity-25 text-black -->
+			Files
+		    </summary>
+		    <div class="card-body">
+			The files are listed on the page of each measurement mode (see above).
+		    </div>
+		</details>
+	    </div>
+	    
+	    <!-- FOOTERBLOCK --><!-- FOOTERBLOCK -->
+
+             <!-- page content END -->
+		    <footer class="pt-5 d-flex justify-content-between">
+			<span><small>
+			    <details>
+				<summary>Copyright &copy; 2024-2026
+				    <a href="https://cfmetabolomics.nl" target="_blank"
+				       rel="noopener noreferrer">Core Facility Metabolomics</a> and 
+				    <a href="https://bioinformaticslaboratory.eu" target="_blank"
+				       rel="noopener noreferrer">Bioinformatics Laboratory</a>.
+				    <!-- (<b>Lipidomics Pipeline</b> on <a href=" https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-TEMPLATE" target="_blank"
+					 rel="noopener noreferrer">GitHub</a>) -->
+				</summary>
+				<br>
+This File: <code>DEV-EncoreBarth/Processing/PreProcessing/Results/0_README.html</code><br>
+			    </details>
+			</small></span>
+			<ul class="nav m-0">
+			    <li class="nav-item">
+				<a class="nav-link text-primary" href="#contact" data-bs-toggle='collapse'>Contact</a>
+				<div id="contact" class='collapse'>
+				    <small>
+					<b>Core Facility Metabolomics</b><br>F.M. Vaz<br>M. van Weeghel<br>
+					+31(0)20 566 1918<br>
+					<a href="../../../not_in_demo.html?kind=email">metabolomics@amsterdamumc.nl</a>
+				    </small>
+				</div>
+			    </li>
+			</ul>
+
+		    </footer>
+
+	</div>
+  </body>
+</html>

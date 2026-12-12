@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+	<meta charset="utf-8">
+	
+<title>DEV-EncoreBarth &mdash; Introduction</title>
+<link rel="icon" type="image/x-icon" href="Code/.htmlconf/img/biolab.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <!-- <script src="script.js"></script> -->
+    <style>
+     * {
+	 box-sizing: border-box;
+     }
+     /* images */
+     .column {
+	 float: left;
+	 width: 50%;
+	 padding: 5px;
+     }
+
+     /* Clearfix (clear floats) */
+     .row::after {
+	 content: "";
+	 clear: both;
+	 display: table;
+     }
+    </style>
+  </head>
+  <body>
+      <header class="navbar navbar-expand-lg bd-navbar sticky-top bg-primary">
+	
+	<nav class="navbar navbar-expand-lg bg-primary container-xxl" data-bs-theme="dark">
+	<a class="navbar-brand" href="#">DEV-EncoreBarth</a>
+	<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+	    <span class="navbar-toggler-icon"></span>
+	</button>
+	<div class="collapse navbar-collapse" id="navbarNavDropdown">
+	    <ul class="navbar-nav">
+		<li class="nav-item">
+		    <a aria-current="page" href="../../0_PROJECT.html" class="nav-link">Home</a>
+		</li>
+		<li class="nav-item">
+		    <a href="../../Data/0_README.html" class="nav-link">Data</a>
+		</li>
+		<li class="nav-item">
+		    <a href="../../Processing/0_SoftwareEnvironment/0_README.html" class="nav-link">Software Environment</a>
+		</li>
+		 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle active'>Lipids Pipeline</a>
+<ul class='dropdown-menu'>
+<li> <a href='../../Processing/Pipeline/0_README.html'  class='dropdown-item active'>Introduction</a></li>
+<li> <a href='../../Processing/Pipeline/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../../Processing/Pipeline/Settings/0_README.html'  class='dropdown-item'>Settings</a></li>
+<li> <a href='../../Processing/Pipeline/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+ 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Preprocessing</a>
+<ul class='dropdown-menu'>
+<li> <a href='../../Processing/PreProcessing/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../../Processing/PreProcessing/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../../Processing/PreProcessing/Results/0_README.html'  class='dropdown-item'>Results</a></li>
+<li> <a href='../../Processing/PreProcessing/Settings/0_README.html'  class='dropdown-item'>Settings</a></li>
+<li> <a href='../../Processing/PreProcessing/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+ 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Annotation</a>
+<ul class='dropdown-menu'>
+<li> <a href='../../Processing/Annotation/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../../Processing/Annotation/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../../Processing/Annotation/Results/0_README.html'  class='dropdown-item'>Results</a></li>
+<li> <a href='../../Processing/Annotation/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+ 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Statistics</a>
+<ul class='dropdown-menu'>
+<li> <a href='../../Processing/Statistics/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../../Processing/Statistics/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../../Processing/Statistics/Results/0_README.html'  class='dropdown-item'>Results</a></li>
+<li> <a href='../../Processing/Statistics/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+
+	    </ul>
+	</div>
+	</nav>
+	<!-- BREADCRUMBS 
+	<nav data-mdb-navbar-init class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+	<nav aria-label="breadcrumb">
+	    <ol class="breadcrumb p-0 bg-body-tertiary rounded-0">
+		
+	    </ol>
+	</nav>
+    </div>
+	</nav>
+	BREADCRUMBS -->
+</header>
+
+      <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+	  <symbol id="house-door-fill" viewBox="0 0 16 16">
+	      <path d="M6.5 14.5v-3.505c0-.245.25-.495.5-.495h2c.25 0 .5.25.5.5v3.5a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5z"/>
+	  </symbol>
+      </svg>
+      <div class="container-xxl">
+	  <!-- page content START -->
+
+<!-- HEADERBLOCK --><!-- HEADERBLOCK -->
+<h3>Support Project: DEV-EncoreBarth Barth Syndrome Cardiac Tissue</h3>
+<br>
+11 Dec 2026
+<br>
+<br>
+
+<h5>Goal</h5>
+Application of the Core Facility Metabolomics
+Lipidomics Pipeline to the <a href="../../Data/0_README.html">DEV-EncoreBarth Barth Syndrome Cardiac Tissue LC-MS lipidomics dataset</a>. These data are measured at the
+<a href="https://www.amc.nl/web/core-facility-metabolomics.htm" target="_blank">
+	Laboratory Genetic Metabolic Diseases (GMD/GMZ)</a> as part of research project:
+<code>DEV-EncoreBarth Barth Syndrome Cardiac Tissue</code>.
+<br>
+The main outcome of the Core Facility Metabolomics
+Lipidomics Pipeline is a list of identified lipids and their
+relative quantities for the individual samples. This list
+is further analysed by the researcher to answer biological
+questions.
+
+<!-- For more information about <b><-- PROJECTTITLE ->title<-- PROJECTTITLE -></b> and the corresponding data, see: <a href="../../Data/0_README.html">Data</a>.  -->
+<br>
+<br>
+
+
+<h5>Description</h5>
+The complete pipeline consists of the following processing steps:
+<ol start="0">
+    <li> Format Conversion &mdash; Conversion of <code>RAW</code> to <code>mzML</code>. This step calls
+        msconvert part of
+        <a href="https://proteowizard.sourceforge.io/" target="_blank">Proteowizard</a> (a
+        set of open-source, cross-platform software
+        libraries and tools)
+        to convert Thermo Scientific <code>RAW</code>
+        format LC-MS lipidomics data to <code>mzML</code>. <code>mzML</code> is
+        the input format for the actual processing.</li>
+    <li>
+        Preprocessing &mdash; The Core Facility Metabolomics
+        Lipidomics Pipeline uses an inhouse modified
+        version of the
+        <a href="https://cran.r-project.org/" target="_blank">R</a>
+        <a href="https://www.bioconductor.org/packages/release/bioc/html/xcms.html"
+           target="_blank">XCMS</a> package
+        to process raw signals from the <code>mzML</code>
+        input files into a list of features (peakgrouplist). These
+        features consist of an m/z, Retention time pair with
+        corresponding intensities for each sample. Preprocessing
+        includes chromatographic peak detection, sample alignment and
+        correspondence analysis (aka peak grouping). The
+        <code>DEV-EncoreBarth Barth Syndrome Cardiac Tissue</code>
+        LC-MS lipidomics dataset was measured in
+        four measurement modes
+        (see <a href="../../Data/0_README.html">Data</a>). Preprocessing
+        is done for each of these measurement modes creating
+        four peakgroup lists:
+        <code>peakgrouplist_NP_Neg.txt</code>, <code>peakgrouplist_NP_Pos.txt</code>, <code>peakgrouplist_RP_Neg.txt</code> and <code>peakgrouplist_RP_Pos.txt</code>.</li>
+    <li> Annotation &mdash; Identification of which lipid
+        is responsible for which feature. The Core
+        Facility Metabolomics Lipidomics Pipeline uses our
+        in house developed annotation tool written in
+        <a href="https://nl.mathworks.com/products/matlab.html"
+           target="_blank">Matlab</a> to annotate the
+        four peakgroup lists:
+        (<code>peakgrouplist_NP_Neg.txt</code>, <code>peakgrouplist_NP_Pos.txt</code>, <code>peakgrouplist_RP_Neg.txt</code> and <code>peakgrouplist_RP_Pos.txt</code>). This is done per lipid
+        class. After manually annotating a few initial lipids the tool
+        automatically annotates other lipids for that class. In an
+        iterative process this annotation is manually curated and
+        corrected with automatic additions. After annotation of all
+        classes the annotated lipids are exported as uncorrected and
+        as internal standard corrected responses to a single Excel
+        file: <code>MS_data.xlsx</code>. </li>
+    <li>Statistics Pipeline &mdash; Our
+        <a href="https://github.com/EDS-Bioinformatics-Laboratory/Lipidomics_statistics_v3"
+           target="_blank">statistics pipeline</a> written in
+        <a href="https://cran.r-project.org/" target="_blank">R</a> uses
+        <code>MS_data.xlsx</code> as input to automatically generate
+        statistics and graphs. These give a good impression of the
+        data. Further analysis and biological interpretation is done
+        by the researcher.</li>
+</ol>
+<h5>Reproducible Research</h5>
+<a href="https://github.com/EDS-Bioinformatics-Laboratory/ENCORE" target="_blank">
+    ENCORE</a> &mdash; ENhancing COmputational REproducibility is a
+<a href="https://bioinformaticslaboratory.eu" target="_blank" rel="noopener noreferrer">
+    Bioinformatics Laboratory</a>
+(<a href="https://www.amsterdamumc.nl/nl.htm" target="_blank">Amsterdam UMC</a>) 
+initiative aimed at improving computational reproducibility. ENCORE
+comprises three components (see
+<a href="https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/blob/f4a054f4a462400b0796204dfba78be491e20bc4/1_Step-by-Step-ENCORE-Guide_v13.pdf"
+   target="_blank">1_Step-by-Step-ENCORE-Guide_v13.pdf</a>)
+<b>1 &mdash; The standardized File System Structure (sFSS)</b>. This provides
+a standardized directory structure (template) according to which a
+project should be organized. It provides sections for the background
+information, data, and computations. The sFSS is initialised by cloning
+<a href="https://github.com/EDS-Bioinformatics-Laboratory/ENCORE" target="_blank">
+    https://github.com/EDS-Bioinformatics-Laboratory/ENCORE.git</a>. <b>2 &mdash; The GitHub
+    repository</b>. Git and GitHub provide a system for software
+version control, hosting, and sharing. The repository only
+contains the software and software documentation. <b>3 &mdash; The FSS Navigator</b>. This
+provides a simple web-based navigation page, which provides a guide
+for peers that aim at inspecting the overall structure and content of
+a project.
+<br>
+<br>
+<h5>Reproducible Lipidomics Pipeline Support</h5>
+The description and components above are aimed at
+research projects where code and documentation can differ considerably
+from project to project.  For the current project 
+<code>DEV-EncoreBarth Barth Syndrome Cardiac Tissue</code> 
+and other Lipidomics Pipeline support projects this is not the
+case. Therefore Lipidomics Pipeline support projects have code and documentation already
+added to the sFSS creating <b>1 &mdash;
+    The standardized File System Structure (sFSS) including shared code
+    and documentation as a single template</b>. The sFSS, shared
+    documentation and code for all Lipidomics Pipeline support
+    projects are initialised by cloning 
+<a href='https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-TEMPLATE.git'
+   target='_blank'>
+    https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-TEMPLATE.git</a>. In
+contrast to Research Projects these Lipidomics Pipeline Support
+projects have no separate GitHub repository associated with them.
+Therefore ENCORE-Lipidomics-TEMPLATE comprises two instead
+of three components.  The second component <b>2 &mdash; 0_PROJECT.html
+    and 0_README.html files</b>. These files are automatically created
+by filling in html templates with project information, settings and
+results. Automatic creation is essential for Lipidomics Pipeline
+Support projects because otherwise the overhead would be too
+much. Like the <b>FSS Navigator</b> it provides simple
+web-based navigation, which is a guide for peers that aim at
+inspecting the overall structure and content of a project. 
+The main reason not to use <b>FSS Navigator</b> is that it uses
+<code>0_PROJECT.md</code> and <code>0_README.md 
+markdown</code> files as input to generate <code>HTML</code> based navigation.
+The <code>markdown</code> files
+turned out to be too limited to present the contents in a clear manner
+(especially for Results pages with many sections). It is easier to directly generate
+<code>HTML</code> without <code>markdown</code> as intermediate
+format.  The filled in sFSS template
+<a href='https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-TEMPLATE.git'
+   target='_blank'>ENCORE-Lipidomics-TEMPLATE.git</a> was created from
+<a href="https://github.com/EDS-Bioinformatics-Laboratory/ENCORE" target="_blank">
+    ENCORE.git</a> Version:
+<code>f4a054f4a462400b0796204dfba78be491e20bc4 (Fri Jul 28 14:04:49
+    2023)</code>. 
+
+<br><br>
+Currently <a href='https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-TEMPLATE.git'
+   target='_blank'>
+    ENCORE-Lipidomics-TEMPLATE</a> only implements ENCORE for the
+    Preprocessing part of the pipeline. The other steps are partially/hardly
+    implemented.
+<ol>
+    <li>Preprocessing &mdash; The pipeline is run from
+	<code>Processing/Pipeline/Code/</code>; the preprocessing code is located in
+	<code>Processing/PreProcessing/Code/</code>. Both
+	fully use the other sFSS directories to read and write. The R
+	code also performs the format conversion and generates
+	<b>0_PROJECT.html
+	    and 0_README.html</b> files for all processing
+	steps. Preprocessing output <code>peakgrouplist_NP_Neg.txt</code>, <code>peakgrouplist_NP_Pos.txt</code>, <code>peakgrouplist_RP_Neg.txt</code> and <code>peakgrouplist_RP_Pos.txt</code> is also written to
+	<code>Processing/Annotation/</code> as input for the next step.
+    </li>
+    <li>Annotation &mdash; The code is not included 
+	except <code>Processing/Annotation/analyse_MS_data.m</code> which
+	is an interfacing script that calls the actual annotation
+	code. The script can only be run when the annotation code is
+	present at a specific location outside the sFSS. The code does not use the sFSS
+	directories to read and write. All input and output are in
+	<code>Processing/Annotation/</code>
+	by default. The code is
+	not published and not available outside the
+	<a href="https://cfmetabolomics.nl" target="_blank"">Core Facility Metabolomics</a>.
+        However, if results are present i.e. <code>MS_data.xlsx</code> and or  
+        <code>annotated_peakdiagrams/</code> exist
+	they will be included in the <b>0_README.html</b> files. 
+    </li>
+    <li>Statistics Pipeline &mdash; The code consists of a single R script that is hosted on 
+	<a href="https://github.com/EDS-Bioinformatics-Laboratory/Lipidomics_statistics_v3"
+           target="_blank">
+	    https://github.com/EDS-Bioinformatics-Laboratory/Lipidomics_statistics_v3</a>.
+	For convenience a copy of the latest stable version is
+	included in the sFSS at location
+        <code>Processing/Statistics/Code</code>. The script does not use the sFSS
+	directories to read and write. 
+    </li>
+</ol>
+
+<br>
+<br>
+				<!-- 
+
+				     <a href='https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-TEMPLATE.git'
+				     target='_blank'>
+				     ENCORE-Lipidomics-TEMPLATE.git</a>
+				     includes code that uses project specific information supplied by
+				     the researcher and summarises the results generated by the Lipidomics
+				     Pipeline to automatically create a similar web-based navigation
+				     page.
+				     Apart from the data description both code and documentation are the
+				     same from project to project. For that reason Lipidomics Pipeline
+				     support projects use a dedicated sFSS template that contains both the
+				     generic part of the documentation (the description of the Core
+				     Facility Metabolomics Lipidomics Pipeline to analyse LC-MS lipidomics
+				     data) and program code. In contrast to research projects the
+				     Lipidomics Pipeline support projects have no separate GitHub
+				     repository. This template is stored on GitHub
+				     <a href='https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-TEMPLATE.git'
+				     target='_blank'>
+				     https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-TEMPLATE.git</a>. The template was created from the <a href="https://github.com/EDS-Bioinformatics-Laboratory/ENCORE" target="_blank">
+				     ENCORE</a> GitHub repository Version:
+				     <code>f4a054f4a462400b0796204dfba78be491e20bc4 (Fri Jul 28 14:04:49
+				     2023)</code>. For Support Project: 
+				     <code>!-- PROJECTTITLE --title!-- PROJECTTITLE --</code> Version:
+				     <code>!-- GITCOMMIT --commit!-- GITCOMMIT --</code> of
+				     <a href='https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-TEMPLATE.git'
+				     target='_blank'>
+				     ENCORE-Lipidomics-TEMPLATE.git</a> was used to initiate the sFSS and it's contents.
+
+
+				     <br><br><br><br><br>
+				     The !-- PROJECTTITLE --title!-- PROJECTTITLE -- data is measured
+				     on a !-- MANUFACTURER --Thermo Scientific!-- MANUFACTURER -- !-- INSTRUMENT --Q-Exactive Plus!-- INSTRUMENT --
+				     LC-MS device. Chromatographic separation is done
+				     on a !-- PHASES --Reverse Phase (RP) and Normal Phase (NP)!-- PHASES --
+				     column. Data are measured in
+				     !-- SCANMODES --negative and positive!-- SCANMODES -- scan mode.
+
+				     <br>
+				     <br>
+				     <h5>Bioinformatician</h5>
+				     !-- BIOINFORMATICIAN --bioinformatician!-- BIOINFORMATICIAN --
+
+
+				     <br>
+				     <br>
+
+				     <div class="card" style="width: 100%;">
+				     <details>
+				     <summary class="card-header">
+				     Files
+				     </summary>
+				     <div class="card-body">
+				     !-- FILELIST --!-- FILELIST --
+				     </div>
+				     </details>
+				     </div>
+
+				     <div class="card text-bg-secondary bg-opacity-25 text-black" style="width: 100%;">
+				     <details>
+				     <summary class="card-header">
+				     Research Project: !-- PROJECTTITLE --title!-- PROJECTTITLE --
+				     </summary>
+				     <div class="card-body">
+				     <h5>Project Goal</h5>
+				     <p>
+				     !-- PROJECTGOAL --goal!-- PROJECTGOAL --
+				     </p>
+				     <h5>Statistical Setup / Data Design</h5>
+				     <p>
+				     !-- PROJECTDESIGN --design!-- PROJECTDESIGN --
+				     </p>
+
+				     <h5>Researcher(s)</h5>
+				     <p>
+				     !-- RESEARCHER --researcher!-- RESEARCHER --
+				     </p>
+				     <h5>Responsible Researcher (PI)</h5>
+				     <p>
+				     !-- RESPONSIBLERESEARCHER --responsible!-- RESPONSIBLERESEARCHER --
+				     </p>
+				     </div>
+				     </details>
+				     </div>
+
+				-->
+
+<!-- FOOTERBLOCK --><!-- FOOTERBLOCK -->
+
+             <!-- page content END -->
+		    <footer class="pt-5 d-flex justify-content-between">
+			<span><small>
+			    <details>
+				<summary>Copyright &copy; 2024-2026
+				    <a href="https://cfmetabolomics.nl" target="_blank"
+				       rel="noopener noreferrer">Core Facility Metabolomics</a> and 
+				    <a href="https://bioinformaticslaboratory.eu" target="_blank"
+				       rel="noopener noreferrer">Bioinformatics Laboratory</a>.
+				    <!-- (<b>Lipidomics Pipeline</b> on <a href=" https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-TEMPLATE" target="_blank"
+					 rel="noopener noreferrer">GitHub</a>) -->
+				</summary>
+				<br>
+This File: <code>DEV-EncoreBarth/Processing/Pipeline/0_README.html</code><br>
+			    </details>
+			</small></span>
+			<ul class="nav m-0">
+			    <li class="nav-item">
+				<a class="nav-link text-primary" href="#contact" data-bs-toggle='collapse'>Contact</a>
+				<div id="contact" class='collapse'>
+				    <small>
+					<b>Core Facility Metabolomics</b><br>F.M. Vaz<br>M. van Weeghel<br>
+					+31(0)20 566 1918<br>
+					<a href="../../not_in_demo.html?kind=email">metabolomics@amsterdamumc.nl</a>
+				    </small>
+				</div>
+			    </li>
+			</ul>
+
+		    </footer>
+
+	</div>
+  </body>
+</html>

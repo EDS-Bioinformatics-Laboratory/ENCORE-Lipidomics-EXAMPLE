@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+	<meta charset="utf-8">
+	
+<title>DEV-EncoreBarth &mdash; Settings</title>
+<link rel="icon" type="image/x-icon" href="../Code/.htmlconf/img/biolab.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <!-- <script src="script.js"></script> -->
+    <style>
+     * {
+	 box-sizing: border-box;
+     }
+     /* images */
+     .column {
+	 float: left;
+	 width: 50%;
+	 padding: 5px;
+     }
+
+     /* Clearfix (clear floats) */
+     .row::after {
+	 content: "";
+	 clear: both;
+	 display: table;
+     }
+    </style>
+  </head>
+  <body>
+      <header class="navbar navbar-expand-lg bd-navbar sticky-top bg-primary">
+	
+	<nav class="navbar navbar-expand-lg bg-primary container-xxl" data-bs-theme="dark">
+	<a class="navbar-brand" href="#">DEV-EncoreBarth</a>
+	<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+	    <span class="navbar-toggler-icon"></span>
+	</button>
+	<div class="collapse navbar-collapse" id="navbarNavDropdown">
+	    <ul class="navbar-nav">
+		<li class="nav-item">
+		    <a aria-current="page" href="../../../0_PROJECT.html" class="nav-link">Home</a>
+		</li>
+		<li class="nav-item">
+		    <a href="../../../Data/0_README.html" class="nav-link">Data</a>
+		</li>
+		<li class="nav-item">
+		    <a href="../../../Processing/0_SoftwareEnvironment/0_README.html" class="nav-link">Software Environment</a>
+		</li>
+		 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle active'>Lipids Pipeline</a>
+<ul class='dropdown-menu'>
+<li> <a href='../../../Processing/Pipeline/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../../../Processing/Pipeline/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../../../Processing/Pipeline/Settings/0_README.html'  class='dropdown-item active'>Settings</a></li>
+<li> <a href='../../../Processing/Pipeline/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+ 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Preprocessing</a>
+<ul class='dropdown-menu'>
+<li> <a href='../../../Processing/PreProcessing/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../../../Processing/PreProcessing/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../../../Processing/PreProcessing/Results/0_README.html'  class='dropdown-item'>Results</a></li>
+<li> <a href='../../../Processing/PreProcessing/Settings/0_README.html'  class='dropdown-item'>Settings</a></li>
+<li> <a href='../../../Processing/PreProcessing/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+ 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Annotation</a>
+<ul class='dropdown-menu'>
+<li> <a href='../../../Processing/Annotation/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../../../Processing/Annotation/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../../../Processing/Annotation/Results/0_README.html'  class='dropdown-item'>Results</a></li>
+<li> <a href='../../../Processing/Annotation/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+ 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Statistics</a>
+<ul class='dropdown-menu'>
+<li> <a href='../../../Processing/Statistics/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../../../Processing/Statistics/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../../../Processing/Statistics/Results/0_README.html'  class='dropdown-item'>Results</a></li>
+<li> <a href='../../../Processing/Statistics/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+
+	    </ul>
+	</div>
+	</nav>
+	<!-- BREADCRUMBS 
+	<nav data-mdb-navbar-init class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+	<nav aria-label="breadcrumb">
+	    <ol class="breadcrumb p-0 bg-body-tertiary rounded-0">
+		
+	    </ol>
+	</nav>
+    </div>
+	</nav>
+	BREADCRUMBS -->
+</header>
+
+      <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+	  <symbol id="house-door-fill" viewBox="0 0 16 16">
+	      <path d="M6.5 14.5v-3.505c0-.245.25-.495.5-.495h2c.25 0 .5.25.5.5v3.5a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5z"/>
+	  </symbol>
+      </svg>
+      <div class="container-xxl">
+	  <!-- page content START -->
+
+<h3>Settings</h3>
+<!-- WINDOWS --><!-- WINDOWS -->
+<!-- LINUX --><!-- LINUX -->
+
+<div class="card" style="width: 100%;">
+    <details>
+	<summary class="card-header">
+	    Lipids Pipeline Steps &mdash; 
+	    <a href="lipidspipeline.tsv" download="lipidspipeline.tsv">lipidspipeline.tsv</a>
+	</summary>
+	<div class="card-body">
+	    The operating system under which the steps of the
+	    pipeline are run is controlled by variables
+	    defined in lipidspipeline.tsv. Their value is
+	    either <code>Windows</code>, <code>Linux</code>, <code>empty</code> or something else e.g <code>Done</code>. If
+	    the value is not equal to the current operating system the step is skipped.
+	    
+
+<ul>
+<li> msconvert [<code>Windows</code>] &mdash; RAW to mzML conversion (mzXML when the flags in proteowizard.tsv contain --mzXML). This step must be done under Windows changing the value to Linux will have no effect.</li>
+<li> ticplots [<code>Windows</code>] &mdash; Creation of Total Ion Chromatograms (TICs).</li>
+<li> xcms [<code>Linux</code>] &mdash; Actual XCMS preprocessing and creation RT correction plots</li>
+<li> eicspreprocessing [<code>Linux</code>] &mdash; Creation IS Extracted Ion Chromatograms (EICs) after preprocessing (RT from database)</li>
+<li> eicsannotation [<code>Windows</code>] &mdash; Creation IS and other annotated peaks Extracted Ion Chromatograms (EICs). MS_data.xlsx must exist in $Annotation.</li>
+<li> eicsexported [<code>Windows</code>] &mdash; Creation Extracted Ion Chromatograms (EICs) for untargeted and other exported peaks. Corresponding tsv must exist in $Annotation</li>
+<li> statistics [<code>Windows</code>] &mdash; Run statistics pipeline. Reads $Statistics/Data/MS_data.xlsx; when missing it is made from $Annotation/MS_data.xlsx without the blank groups (statistics.tsv)</li>
+<li> eicsstatistics [<code>Windows</code>] &mdash; Creation EIC plots for most significantly different lipids. Statistics output must be present in Sharing/Statistics</li>
+<li> pptx [<code>Wait</code>] &mdash; Run makeppt.R. Summarise pipeline results so far in a powerpoint.</li>
+<li> html [<code>Windows|Linux</code>] &mdash; Run makehtml.R. Summarise pipeline results so far in a 0_README.html files.</li>
+</ul>
+	</div>
+    </details>
+</div>
+
+<div class="card" style="width: 100%;">
+    <details>
+	<summary class="card-header">
+	    Output Formatting: Figures, Html, and Powerpoint &mdash;
+	    <a href="outputformatting.tsv" download>outputformatting.tsv</a>
+	</summary>
+	<div class="card-body">
+	    
+
+<ul>
+<li> groupcolors [<code>TRUE</code>] &mdash; If TRUE plots are colored by group. FALSE should color the plots by sample, but coloring by sample is not implemented (yet), so plots are always colored by group.</li>
+<li> figcolumns [<code>2</code>] &mdash; Sets the number of columns for figures of individual samples or lipids in HTML. E.g. Total Ion Current plots for individual samples. For large sets it might be better to use a bigger value. Figures can always be opened (enlarged) by clicking them.</li>
+<li> clusterrows [<code>12</code>] &mdash; Number of rows on the Cluster Sizes slide (PowerPoint). If empty this is the number of lipid clusters: two long columns (Class and Size) that usually do not fit on the slide. With a value the two columns are folded to this length.</li>
+</ul>
+	</div>
+    </details>
+</div>
+
+<div class="card" style="width: 100%;">
+    <details>
+	<summary class="card-header">
+	    Proteowizard Configuration <a href="proteowizard.tsv" download>proteowizard.tsv</a>
+	</summary>
+	<div class="card-body">
+	    Proteowizard can be configured by changing the values in proteowizard.tsv.
+	    
+
+<ul>
+<li> msconvert [<code>C:\Program Files\ProteoWizard\ProteoWizard3\msconvert.exe</code>] &mdash; Executable including full path.</li>
+<li> flags [<code>--zlib --filter "peakPicking vendor msLevel=1-1"</code>] &mdash; Command line options which  control the output format (order matters). </li>
+<li> datadir [<code>G:\divg\GMZ\Exploris\Lipids\data files;G:\divg\GMZ\Xcalibur\LIPIDS\data files;G:\divg\GMZ\Xcalibur 3\LIPIDS\data files;L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files</code>] &mdash; Normally the RAW files are in locations set in the sample lists. If these locations do not exist or the RAW files are not present msconvert will look in alternative locations. These locations are defined by this variable as a semicolon separated list. </li>
+</ul>
+	</div>
+    </details>
+</div>
+
+<div class="card" style="width: 100%;">
+    <details>
+	<summary class="card-header">
+	    Statistics Input &mdash; <a href="statistics.tsv" download>statistics.tsv</a>
+	</summary>
+	<div class="card-body">
+	    The groups left out of Processing/Statistics/Data/MS_data.xlsx
+	    (the blank groups) can be configured by changing the values in statistics.tsv.
+	    
+
+<ul>
+<li> filters [<code>Sample.Type!=blank</code>] &mdash; Samples (sample list columns) whose groups are left out of the statistics. When Processing/Statistics/Data/MS_data.xlsx does not exist, the statistics step makes it from Processing/Annotation/MS_data.xlsx and removes, on every sheet, the columns of each group of which no sample passes these filters. An existing Processing/Statistics/Data/MS_data.xlsx is used as it is; delete it to make it again.</li>
+</ul>
+	</div>
+    </details>
+</div>
+<br>
+<h4>Plots</h4>
+<br>
+<h5>Total Ion Current (TIC) Chromatograms</h5>
+<div class="card" style="width: 100%;">
+    <details>
+	<summary class="card-header">
+	    <b>Before preprocessing</b> Total Ion Current (TIC) Chromatograms &mdash;
+	    <a href="tics.tsv" download>tics.tsv</a>
+	</summary>
+	<div class="card-body">
+	    TICs can be configured by changing the values in tics.tsv.
+	    
+
+<ul>
+<li> ylimits [<code>all</code>] &mdash; A character string specifying the y-axis limits: "all", "group", or "sample". Defaults to "all"</li>
+<li> forceall [<code>FALSE</code>] &mdash; A logical value indicating whether to force re-computation of TICs even if a saved file exists. Defaults to FALSE.</li>
+<li> forceimg [<code>TRUE</code>] &mdash; A logical value indicating whether to force re-creation of TIC plots even if existing ones are found (the TICs themselves are not recomputed).</li>
+</ul>
+	</div>
+    </details>
+</div>
+<br>
+<h5>Extracted Ion Chromatograms (EIC)</h5>
+<div class="card" style="width: 100%;">
+    <details>
+	<summary class="card-header">
+	    <b>Preprocessing</b> Internal Standards &mdash;
+	    <a href="eics_preprocessing.tsv" download>eics_preprocessing.tsv</a>
+	</summary>
+	<div class="card-body">
+	    EICs can be configured by changing the values in eics_preprocessing.tsv.
+	    
+
+<ul>
+<li> mz_delta [<code>0.05</code>] &mdash; Chromatograms will be extracted for masses between m/z - mz_delta and m/z + mz_delta</li>
+<li> RT_delta [<code>50</code>] &mdash; Chromatograms will be drawn between RT - RT_delta and RT + RT_delta</li>
+<li> RT_deltacalc [<code></code>] &mdash; Chromatograms will be calculated between RT - RT_deltacalc and RT + RT_deltacalc. If empty full RT range will be used. If RT_deltacalc &lt; max(RT_delta,25) it will automatically be changed to max(RT_delta,25)</li>
+<li> correctedRT [<code>TRUE</code>] &mdash; Retention Time</li>
+<li> forceimg [<code>TRUE</code>] &mdash; force image recreation even if images already exist EICs won't be recalculated but different RT_deltas can be used in figures</li>
+<li> forceall [<code>FALSE</code>] &mdash; recalculate EICs and overwrite images if they already exist</li>
+<li> filters [<code>Sample.Type!=blank,technical</code>] &mdash; List of filters to select samples based on phenoData</li>
+</ul>
+	</div>
+    </details>
+</div>
+
+<div class="card" style="width: 100%;">
+    <details>
+	<summary class="card-header">
+	    <b>Annotation</b> Internal Standards and other lipids &mdash;
+	    <a href="eics_annotation.tsv" download>eics_annotation.tsv</a>
+	</summary>
+	<div class="card-body">
+	    EICs can be configured by changing the values in eics_annotation.tsv.
+	    
+
+<ul>
+<li> mz_delta [<code>0.05</code>] &mdash; Chromatograms will be extracted for masses between m/z - mz_delta and m/z + mz_delta</li>
+<li> RT_delta [<code>25</code>] &mdash; Chromatograms will be drawn between RT - RT_delta and RT + RT_delta</li>
+<li> RT_deltacalc [<code></code>] &mdash; Chromatograms will be calculated between RT - RT_deltacalc and RT + RT_deltacalc. If empty full RT range will be used. If RT_deltacalc &lt; max(RT_delta,25) it will automatically be changed to max(RT_delta,25)</li>
+<li> correctedRT [<code>TRUE</code>] &mdash; Corrected Retention Time. If FALSE: use Retention time before correction. Changing this value only has an effect when EICs are calculated (first time or forceall=TRUE).</li>
+<li> forceimg [<code>TRUE</code>] &mdash; force image recreation even if images already exist EICs won't be recalculated but different RT_deltas can be used in figures</li>
+<li> forceall [<code>FALSE</code>] &mdash; recalculate EICs and overwrite images if they already exist</li>
+<li> other [<code></code>] &mdash; Other annotated lipids for which to get extracted ion chromatograms list ; or | separated</li>
+<li> filters [<code>Sample.Type!=blank,technical</code>] &mdash; List of filters to select samples based on phenoData</li>
+</ul>
+	</div>
+    </details>
+</div>
+
+<div class="card" style="width: 100%;">
+    <details>
+	<summary class="card-header">
+	    <b>Statistics</b> Significant Lipids &mdash;
+	    <a href="eics_statistics.tsv" download>eics_statistics.tsv</a>
+	</summary>
+	<div class="card-body">
+	    EICs can be configured by changing the values in eics_statistics.tsv.
+	    
+
+<ul>
+<li> mz_delta [<code>0.05</code>] &mdash; Chromatograms will be extracted for masses between m/z - mz_delta and m/z + mz_delta</li>
+<li> RT_delta [<code>15</code>] &mdash; Chromatograms will be drawn between RT - RT_delta and RT + RT_delta</li>
+<li> RT_deltacalc [<code>50</code>] &mdash; Chromatograms will be calculated between RT - RT_deltacalc and RT + RT_deltacalc. If empty full RT range will be used. If RT_deltacalc &lt; max(RT_delta,25) it will automatically be changed to max(RT_delta,25)</li>
+<li> correctedRT [<code>TRUE</code>] &mdash; Retention Time</li>
+<li> forceimg [<code>TRUE</code>] &mdash; force image recreation even if images already exist EICs won't be recalculated but different RT_deltas can be used in figures</li>
+<li> forceall [<code>FALSE</code>] &mdash; recalculate EICs and overwrite images if they already exist</li>
+<li> other [<code></code>] &mdash; Other annotated lipids for which to get extracted ion chromatograms list ; or | separated</li>
+<li> top [<code>10</code>] &mdash; Extracted ion chromatograms are created for the top # most significantly different lipids</li>
+<li> statistic [<code>p_value</code>] &mdash; Statistic for selection and sorting  (Fold_change, Log2_fold_change, p_value, HOLM, BONFERRONI, FDR, VIP_score)</li>
+<li> filters [<code>Sample.Type!=blank,technical</code>] &mdash; List of filters to select samples based on phenoData</li>
+</ul>
+	</div>
+    </details>
+</div>
+
+<div class="card" style="width: 100%;">
+    <details>
+	<summary class="card-header">
+	    <b>Exported Peaks</b> saved from matlab with <code>Export / Selected Peaks</code> &mdash;
+	    <a href="eics_exportedpeaks.tsv" download>eics_exportedpeaks.tsv</a>
+	</summary>
+	<div class="card-body">
+	    EICs can be configured by changing the values in eics_exportedpeaks.tsv.
+	    
+
+<ul>
+<li> mz_delta [<code>0.05</code>] &mdash; Chromatograms will be extracted for masses between m/z - mz_delta and m/z + mz_delta</li>
+<li> RT_delta [<code>10</code>] &mdash; Chromatograms will be drawn between RT - RT_delta and RT + RT_delta</li>
+<li> RT_deltacalc [<code></code>] &mdash; Chromatograms will be calculated between RT - RT_deltacalc and RT + RT_deltacalc. If empty full RT range will be used. If RT_deltacalc &lt; max(RT_delta,25) it will automatically be changed to max(RT_delta,25)</li>
+<li> correctedRT [<code>TRUE</code>] &mdash; Retention Time</li>
+<li> forceimg [<code>TRUE</code>] &mdash; force image recreation even if images already exist EICs won't be recalculated but different RT_deltas can be used in figures</li>
+<li> forceall [<code>FALSE</code>] &mdash; recalculate EICs and overwrite images if they already exist</li>
+<li> exported_peaks [<code></code>] &mdash; List of export directories and/or tsv files with exported peaks places in $Processing/Annotation</li>
+<li> filters [<code>Sample.Type!=blank,technical</code>] &mdash; List of filters</li>
+</ul>
+	</div>
+    </details>
+</div>
+
+             <!-- page content END -->
+		    <footer class="pt-5 d-flex justify-content-between">
+			<span><small>
+			    <details>
+				<summary>Copyright &copy; 2024-2026
+				    <a href="https://cfmetabolomics.nl" target="_blank"
+				       rel="noopener noreferrer">Core Facility Metabolomics</a> and 
+				    <a href="https://bioinformaticslaboratory.eu" target="_blank"
+				       rel="noopener noreferrer">Bioinformatics Laboratory</a>.
+				    <!-- (<b>Lipidomics Pipeline</b> on <a href=" https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-TEMPLATE" target="_blank"
+					 rel="noopener noreferrer">GitHub</a>) -->
+				</summary>
+				<br>
+This File: <code>DEV-EncoreBarth/Processing/Pipeline/Settings/0_README.html</code><br>
+			    </details>
+			</small></span>
+			<ul class="nav m-0">
+			    <li class="nav-item">
+				<a class="nav-link text-primary" href="#contact" data-bs-toggle='collapse'>Contact</a>
+				<div id="contact" class='collapse'>
+				    <small>
+					<b>Core Facility Metabolomics</b><br>F.M. Vaz<br>M. van Weeghel<br>
+					+31(0)20 566 1918<br>
+					<a href="../../../not_in_demo.html?kind=email">metabolomics@amsterdamumc.nl</a>
+				    </small>
+				</div>
+			    </li>
+			</ul>
+
+		    </footer>
+
+	</div>
+  </body>
+</html>

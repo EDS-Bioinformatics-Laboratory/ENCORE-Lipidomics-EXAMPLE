@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DEV-EncoreBarth &mdash; Not in the online demo</title>
+    <link rel="icon" type="image/x-icon" href="./Processing/Pipeline/Code/.htmlconf/img/biolab.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  </head>
+  <body>
+    <header class="navbar bg-primary" data-bs-theme="dark">
+      <nav class="container-xxl">
+        <a class="navbar-brand" href="0_PROJECT.html">DEV-EncoreBarth</a>
+      </nav>
+    </header>
+    <main class="container-xxl my-4" style="max-width: 50rem;">
+      <h1 class="h3">Not available in this online demo</h1>
+      <p id="item" class="font-monospace text-secondary"></p>
+      <p id="reason"></p>
+      <p>
+        This online demo shows the HTML pages of the example project DEV-EncoreBarth of the
+        <a href="https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-TEMPLATE/tree/v2.1">ENCORE Lipidomics Template (ELT), version v2.1</a>.
+        The complete project is in the Zenodo record
+        <a href="https://doi.org/10.5281/zenodo.24783006">doi:10.5281/zenodo.24783006</a>;
+        see the <a href="https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-EXAMPLE">README of the demo</a>.
+      </p>
+      <p>
+        <a id="back" class="btn btn-primary" href="0_PROJECT.html">Back to the previous page</a>
+        <a class="btn btn-outline-secondary" href="0_PROJECT.html">Project home</a>
+      </p>
+    </main>
+    <script>
+      (function () {
+        var reasons = {
+          mzml: "The mzML files (the measurements converted from the vendor RAW files) are not part of the online demo. They are in DEV-EncoreBarth_mzML.zip in the Zenodo record.",
+          raw: "This link points to the vendor RAW file in the internal archive of the laboratory where the samples were measured. The RAW files are not public; the mzML files converted from them are in DEV-EncoreBarth_mzML.zip in the Zenodo record.",
+          rdata: "The intermediate results of R (.Rdata files) are not part of the online demo. They are in DEV-EncoreBarth_project.zip in the Zenodo record.",
+          peakgrouplist: "The peak group lists are not part of the online demo, because of their size. They are in DEV-EncoreBarth_project.zip in the Zenodo record; SHA256SUMS in the record has their checksums.",
+          email: "In a project made with the ELT this link sends an e-mail to the laboratory that runs the project. It does not work in this demo, which is not a running project. For questions about the ELT, see its GitHub repository."
+        };
+        var params = new URLSearchParams(window.location.search);
+        var kind = params.get("kind");
+        var item = params.get("item");
+        document.getElementById("reason").textContent =
+          reasons[kind] || "This file is not part of the online demo. The complete project is in the Zenodo record.";
+        if (item) {
+          document.getElementById("item").textContent = item;
+        }
+        var back = document.getElementById("back");
+        var sameSite = document.referrer && document.referrer.indexOf(window.location.origin) === 0;
+        if (sameSite && window.history.length > 1) {
+          back.addEventListener("click", function (e) {
+            e.preventDefault();
+            window.history.back();
+          });
+        } else {
+          back.textContent = "Go to the project home page";
+        }
+      })();
+    </script>
+  </body>
+</html>

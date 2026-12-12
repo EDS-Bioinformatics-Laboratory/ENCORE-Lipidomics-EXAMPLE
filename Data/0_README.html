@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+	<meta charset="utf-8">
+	
+<title>DEV-EncoreBarth &mdash; Data</title>
+<link rel="icon" type="image/x-icon" href="../Processing/Pipeline/Code/.htmlconf/img/biolab.png">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <!-- <script src="script.js"></script> -->
+    <style>
+     * {
+	 box-sizing: border-box;
+     }
+     /* images */
+     .column {
+	 float: left;
+	 width: 50%;
+	 padding: 5px;
+     }
+
+     /* Clearfix (clear floats) */
+     .row::after {
+	 content: "";
+	 clear: both;
+	 display: table;
+     }
+    </style>
+  </head>
+  <body>
+      <header class="navbar navbar-expand-lg bd-navbar sticky-top bg-primary">
+	
+	<nav class="navbar navbar-expand-lg bg-primary container-xxl" data-bs-theme="dark">
+	<a class="navbar-brand" href="#">DEV-EncoreBarth</a>
+	<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+	    <span class="navbar-toggler-icon"></span>
+	</button>
+	<div class="collapse navbar-collapse" id="navbarNavDropdown">
+	    <ul class="navbar-nav">
+		<li class="nav-item">
+		    <a aria-current="page" href="../0_PROJECT.html" class="nav-link">Home</a>
+		</li>
+		<li class="nav-item">
+		    <a href="../Data/0_README.html" class="nav-link">Data</a>
+		</li>
+		<li class="nav-item">
+		    <a href="../Processing/0_SoftwareEnvironment/0_README.html" class="nav-link">Software Environment</a>
+		</li>
+		 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Lipids Pipeline</a>
+<ul class='dropdown-menu'>
+<li> <a href='../Processing/Pipeline/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../Processing/Pipeline/Data/0_README.html'  class='dropdown-item active'>Data</a></li>
+<li> <a href='../Processing/Pipeline/Settings/0_README.html'  class='dropdown-item'>Settings</a></li>
+<li> <a href='../Processing/Pipeline/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+ 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Preprocessing</a>
+<ul class='dropdown-menu'>
+<li> <a href='../Processing/PreProcessing/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../Processing/PreProcessing/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../Processing/PreProcessing/Results/0_README.html'  class='dropdown-item'>Results</a></li>
+<li> <a href='../Processing/PreProcessing/Settings/0_README.html'  class='dropdown-item'>Settings</a></li>
+<li> <a href='../Processing/PreProcessing/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+ 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Annotation</a>
+<ul class='dropdown-menu'>
+<li> <a href='../Processing/Annotation/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../Processing/Annotation/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../Processing/Annotation/Results/0_README.html'  class='dropdown-item'>Results</a></li>
+<li> <a href='../Processing/Annotation/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+ 
+<li class='nav-item dropdown'>
+<a href='#' role='button' data-bs-toggle='dropdown' aria-expanded='false' class='nav-link dropdown-toggle'>Statistics</a>
+<ul class='dropdown-menu'>
+<li> <a href='../Processing/Statistics/0_README.html'  class='dropdown-item'>Introduction</a></li>
+<li> <a href='../Processing/Statistics/Data/0_README.html'  class='dropdown-item'>Data</a></li>
+<li> <a href='../Processing/Statistics/Results/0_README.html'  class='dropdown-item'>Results</a></li>
+<li> <a href='../Processing/Statistics/Code/0_README.html'  class='dropdown-item'>Code</a></li>
+</ul>
+</li>
+
+	    </ul>
+	</div>
+	</nav>
+	<!-- BREADCRUMBS 
+	<nav data-mdb-navbar-init class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+	<nav aria-label="breadcrumb">
+	    <ol class="breadcrumb p-0 bg-body-tertiary rounded-0">
+		
+	    </ol>
+	</nav>
+    </div>
+	</nav>
+	BREADCRUMBS -->
+</header>
+
+      <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+	  <symbol id="house-door-fill" viewBox="0 0 16 16">
+	      <path d="M6.5 14.5v-3.505c0-.245.25-.495.5-.495h2c.25 0 .5.25.5.5v3.5a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5z"/>
+	  </symbol>
+      </svg>
+      <div class="container-xxl">
+	  <!-- page content START -->
+
+<!-- HEADERBLOCK --><!-- HEADERBLOCK -->
+<p>
+<h4>The DEV-EncoreBarth Barth Syndrome Cardiac Tissue LC-MS lipidomics dataset</h4>
+Only Lipidomics Pipeline input data are stored in <code>Home/Data/</code>. Processing
+results are stored in <code>Home/Processing/</code> sub directories.
+</p>
+
+
+<h5>Measurements</h5>
+The data is measured
+on a Thermo Scientific
+Q Exactive Plus
+LC-MS device. Chromatographic separation is done
+on a <!-- PHASES -->Reverse Phase (RP) and Normal Phase (NP)<!-- PHASES -->
+column. Data are measured in
+<!-- SCANMODES -->negative and positive<!-- SCANMODES --> scan mode.
+
+<!-- FILTERSECTION --><!-- FILTERSECTION -->
+<br>
+<br>
+
+The complete dataset consists of 
+112 measurements in
+4 modes (NP-, NP+, RP-, RP+) for
+28 samples
+from 5 sample groups (including QC and blank samples)<!-- ACTIVEFILTERS --><!-- ACTIVEFILTERS -->.<br>
+<br>
+
+<div class='container'> 
+    <table class="table table-sm">
+<caption>Table 1: DEV-EncoreBarth Barth Syndrome Cardiac Tissue LC-MS lipidomics dataset without filters</caption>
+<thead>
+<tr>
+<th scope="col">Group</th>
+<th scope="col">Samples</th>
+<th scope="col">NP-</th>
+<th scope="col">NP+</th>
+<th scope="col">RP-</th>
+<th scope="col">RP+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Group_01_Control</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Group_02_Barth</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Group_03_QC_pool</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Group_04_Blank_IS</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Group_05_Blank</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+<td>6</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+
+<div class="alert alert-primary alert-dismissible fade show" role="alert">
+    <strong>Filters</strong> &mdash; This is the complete dataset. Samples can
+    be left out before each processing step. See the Data directories
+    of the processing directories to see whether filters are applied. 
+  <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+</div>
+
+<br>
+
+
+<h5>Data Organisation (Directory Structure)</h5>
+
+<br>
+<!-- : !-- PEAKLISTS --not yet created!-- PEAKLISTS --.<br> -->
+
+<div  class="container border border-1 border-dark">
+    <code>Data/Meta/</code><br>
+    <div class="container">
+	Meta data
+	
+
+<ul>
+<li> <a href='Meta/DEV-EncoreBarth_samplelist_NP.csv'>DEV-EncoreBarth_samplelist_NP.csv</a> - Sample List: NP-, NP+</li>
+<li> <a href='Meta/DEV-EncoreBarth_samplelist_RP.csv'>DEV-EncoreBarth_samplelist_RP.csv</a> - Sample List: RP-, RP+</li>
+<li> <a href='Meta/samplefilters.tsv'>samplefilters.tsv</a> - Filters to remove samples from Samplelists before preprocessing</li>
+<li> <a href='Meta/internal_standards.tsv'>internal_standards.tsv</a> - Internal standards added to the samples (amounts in nM); selects the internal standards shown in the IS plots</li>
+<li> <a href='Meta/Template/Barth.xlsx'>Template/Barth.xlsx</a> - Project Template containing project information. Information is also used to fill this page. </li>
+</ul>
+    </div>
+    
+    <code>Data/Raw/</code><br>
+    <div class="container">
+	Unprocessed measurement data from the instrument
+	<!-- RAWDATA --><br>Directory is empty<br>
+<div class='container'>
+Data is stored in: <b>L:\Basic\divg\GMZ\Xcalibur Archief\LIPIDS\data files\</b><details>
+<summary>Files</summary>
+<div class='alert alert-warning py-1 px-2 small' role='note'>The links to the RAW files point to the network location where the measurements are archived. They only work on a computer with access to that location.</div>
+
+
+<ul>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0013.RAW">LIPIDS_20230126_0013.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0021.RAW">LIPIDS_20230126_0021.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0031.RAW">LIPIDS_20230126_0031.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0051.RAW">LIPIDS_20230126_0051.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0075.RAW">LIPIDS_20230126_0075.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0030.RAW">LIPIDS_20230126_0030.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0036.RAW">LIPIDS_20230126_0036.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0038.RAW">LIPIDS_20230126_0038.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0052.RAW">LIPIDS_20230126_0052.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0058.RAW">LIPIDS_20230126_0058.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0003.RAW">LIPIDS_20230126_0003.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0016.RAW">LIPIDS_20230126_0016.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0029.RAW">LIPIDS_20230126_0029.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0047.RAW">LIPIDS_20230126_0047.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0065.RAW">LIPIDS_20230126_0065.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0083.RAW">LIPIDS_20230126_0083.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0002.RAW">LIPIDS_20230126_0002.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0015.RAW">LIPIDS_20230126_0015.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0028.RAW">LIPIDS_20230126_0028.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0046.RAW">LIPIDS_20230126_0046.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0064.RAW">LIPIDS_20230126_0064.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0082.RAW">LIPIDS_20230126_0082.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0001.RAW">LIPIDS_20230126_0001.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0014.RAW">LIPIDS_20230126_0014.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0027.RAW">LIPIDS_20230126_0027.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0045.RAW">LIPIDS_20230126_0045.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0063.RAW">LIPIDS_20230126_0063.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0081.RAW">LIPIDS_20230126_0081.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0096.RAW">LIPIDS_20230126_0096.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0104.RAW">LIPIDS_20230126_0104.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0114.RAW">LIPIDS_20230126_0114.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0134.RAW">LIPIDS_20230126_0134.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0158.RAW">LIPIDS_20230126_0158.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0113.RAW">LIPIDS_20230126_0113.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0119.RAW">LIPIDS_20230126_0119.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0121.RAW">LIPIDS_20230126_0121.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0135.RAW">LIPIDS_20230126_0135.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0141.RAW">LIPIDS_20230126_0141.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0086.RAW">LIPIDS_20230126_0086.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0099.RAW">LIPIDS_20230126_0099.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0112.RAW">LIPIDS_20230126_0112.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0130.RAW">LIPIDS_20230126_0130.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0148.RAW">LIPIDS_20230126_0148.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0166.RAW">LIPIDS_20230126_0166.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0085.RAW">LIPIDS_20230126_0085.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0098.RAW">LIPIDS_20230126_0098.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0111.RAW">LIPIDS_20230126_0111.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0129.RAW">LIPIDS_20230126_0129.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0147.RAW">LIPIDS_20230126_0147.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0165.RAW">LIPIDS_20230126_0165.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0084.RAW">LIPIDS_20230126_0084.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0097.RAW">LIPIDS_20230126_0097.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0110.RAW">LIPIDS_20230126_0110.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0128.RAW">LIPIDS_20230126_0128.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0146.RAW">LIPIDS_20230126_0146.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230126_0164.RAW">LIPIDS_20230126_0164.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_013.RAW">LIPIDS_20230131_013.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_021.RAW">LIPIDS_20230131_021.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_031.RAW">LIPIDS_20230131_031.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_051.RAW">LIPIDS_20230131_051.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_075.RAW">LIPIDS_20230131_075.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_030.RAW">LIPIDS_20230131_030.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_036.RAW">LIPIDS_20230131_036.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_038.RAW">LIPIDS_20230131_038.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_052.RAW">LIPIDS_20230131_052.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_058.RAW">LIPIDS_20230131_058.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_003.RAW">LIPIDS_20230131_003.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_016.RAW">LIPIDS_20230131_016.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_029.RAW">LIPIDS_20230131_029.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_047.RAW">LIPIDS_20230131_047.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_065.RAW">LIPIDS_20230131_065.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_083.RAW">LIPIDS_20230131_083.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_002.RAW">LIPIDS_20230131_002.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_015.RAW">LIPIDS_20230131_015.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_028.RAW">LIPIDS_20230131_028.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_046.RAW">LIPIDS_20230131_046.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_064.RAW">LIPIDS_20230131_064.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_082.RAW">LIPIDS_20230131_082.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_001.RAW">LIPIDS_20230131_001.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_014.RAW">LIPIDS_20230131_014.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_027.RAW">LIPIDS_20230131_027.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_045.RAW">LIPIDS_20230131_045.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_063.RAW">LIPIDS_20230131_063.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_081.RAW">LIPIDS_20230131_081.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_096.RAW">LIPIDS_20230131_096.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_104.RAW">LIPIDS_20230131_104.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_114.RAW">LIPIDS_20230131_114.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_134.RAW">LIPIDS_20230131_134.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_158.RAW">LIPIDS_20230131_158.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_113.RAW">LIPIDS_20230131_113.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_119.RAW">LIPIDS_20230131_119.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_121.RAW">LIPIDS_20230131_121.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_135.RAW">LIPIDS_20230131_135.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_141.RAW">LIPIDS_20230131_141.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_086.RAW">LIPIDS_20230131_086.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_099.RAW">LIPIDS_20230131_099.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_112.RAW">LIPIDS_20230131_112.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_130.RAW">LIPIDS_20230131_130.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_148.RAW">LIPIDS_20230131_148.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_166.RAW">LIPIDS_20230131_166.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_085.RAW">LIPIDS_20230131_085.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_098.RAW">LIPIDS_20230131_098.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_111.RAW">LIPIDS_20230131_111.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_129.RAW">LIPIDS_20230131_129.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_147.RAW">LIPIDS_20230131_147.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_165.RAW">LIPIDS_20230131_165.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_084.RAW">LIPIDS_20230131_084.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_097.RAW">LIPIDS_20230131_097.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_110.RAW">LIPIDS_20230131_110.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_128.RAW">LIPIDS_20230131_128.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_146.RAW">LIPIDS_20230131_146.RAW</a></li>
+<li> <a href="../not_in_demo.html?kind=raw&amp;item=LIPIDS_20230131_164.RAW">LIPIDS_20230131_164.RAW</a></li>
+</ul></details>
+ </div><br><!-- RAWDATA -->
+    </div>
+    
+    <code>Data/Processed/</code><br>
+    <div class="container">
+	mzML files result of conversion from Raw to mzML
+	<!-- PROCESSEDDATA --><details>
+<summary>Files</summary>
+ <div class='alert alert-warning py-1 px-2 small' role='note'>Data files (mzML/mzXML, .Rdata and peak group lists) are only present in the complete project directory. In a copy of these pages without the data files their links do not work.</div>
+ 
+
+<ul>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0013.mzML">NP_Neg/Group_01_Control/LIPIDS_20230126_0013.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0021.mzML">NP_Neg/Group_01_Control/LIPIDS_20230126_0021.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0031.mzML">NP_Neg/Group_01_Control/LIPIDS_20230126_0031.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0051.mzML">NP_Neg/Group_01_Control/LIPIDS_20230126_0051.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0075.mzML">NP_Neg/Group_01_Control/LIPIDS_20230126_0075.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0030.mzML">NP_Neg/Group_02_Barth/LIPIDS_20230126_0030.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0036.mzML">NP_Neg/Group_02_Barth/LIPIDS_20230126_0036.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0038.mzML">NP_Neg/Group_02_Barth/LIPIDS_20230126_0038.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0052.mzML">NP_Neg/Group_02_Barth/LIPIDS_20230126_0052.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0058.mzML">NP_Neg/Group_02_Barth/LIPIDS_20230126_0058.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0003.mzML">NP_Neg/Group_03_QC_pool/LIPIDS_20230126_0003.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0016.mzML">NP_Neg/Group_03_QC_pool/LIPIDS_20230126_0016.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0029.mzML">NP_Neg/Group_03_QC_pool/LIPIDS_20230126_0029.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0047.mzML">NP_Neg/Group_03_QC_pool/LIPIDS_20230126_0047.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0065.mzML">NP_Neg/Group_03_QC_pool/LIPIDS_20230126_0065.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0083.mzML">NP_Neg/Group_03_QC_pool/LIPIDS_20230126_0083.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0002.mzML">NP_Neg/Group_04_Blank_IS/LIPIDS_20230126_0002.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0015.mzML">NP_Neg/Group_04_Blank_IS/LIPIDS_20230126_0015.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0028.mzML">NP_Neg/Group_04_Blank_IS/LIPIDS_20230126_0028.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0046.mzML">NP_Neg/Group_04_Blank_IS/LIPIDS_20230126_0046.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0064.mzML">NP_Neg/Group_04_Blank_IS/LIPIDS_20230126_0064.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0082.mzML">NP_Neg/Group_04_Blank_IS/LIPIDS_20230126_0082.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0001.mzML">NP_Neg/Group_05_Blank/LIPIDS_20230126_0001.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0014.mzML">NP_Neg/Group_05_Blank/LIPIDS_20230126_0014.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0027.mzML">NP_Neg/Group_05_Blank/LIPIDS_20230126_0027.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0045.mzML">NP_Neg/Group_05_Blank/LIPIDS_20230126_0045.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0063.mzML">NP_Neg/Group_05_Blank/LIPIDS_20230126_0063.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0081.mzML">NP_Neg/Group_05_Blank/LIPIDS_20230126_0081.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0096.mzML">NP_Pos/Group_01_Control/LIPIDS_20230126_0096.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0104.mzML">NP_Pos/Group_01_Control/LIPIDS_20230126_0104.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0114.mzML">NP_Pos/Group_01_Control/LIPIDS_20230126_0114.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0134.mzML">NP_Pos/Group_01_Control/LIPIDS_20230126_0134.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0158.mzML">NP_Pos/Group_01_Control/LIPIDS_20230126_0158.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0113.mzML">NP_Pos/Group_02_Barth/LIPIDS_20230126_0113.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0119.mzML">NP_Pos/Group_02_Barth/LIPIDS_20230126_0119.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0121.mzML">NP_Pos/Group_02_Barth/LIPIDS_20230126_0121.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0135.mzML">NP_Pos/Group_02_Barth/LIPIDS_20230126_0135.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0141.mzML">NP_Pos/Group_02_Barth/LIPIDS_20230126_0141.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0086.mzML">NP_Pos/Group_03_QC_pool/LIPIDS_20230126_0086.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0099.mzML">NP_Pos/Group_03_QC_pool/LIPIDS_20230126_0099.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0112.mzML">NP_Pos/Group_03_QC_pool/LIPIDS_20230126_0112.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0130.mzML">NP_Pos/Group_03_QC_pool/LIPIDS_20230126_0130.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0148.mzML">NP_Pos/Group_03_QC_pool/LIPIDS_20230126_0148.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0166.mzML">NP_Pos/Group_03_QC_pool/LIPIDS_20230126_0166.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0085.mzML">NP_Pos/Group_04_Blank_IS/LIPIDS_20230126_0085.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0098.mzML">NP_Pos/Group_04_Blank_IS/LIPIDS_20230126_0098.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0111.mzML">NP_Pos/Group_04_Blank_IS/LIPIDS_20230126_0111.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0129.mzML">NP_Pos/Group_04_Blank_IS/LIPIDS_20230126_0129.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0147.mzML">NP_Pos/Group_04_Blank_IS/LIPIDS_20230126_0147.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0165.mzML">NP_Pos/Group_04_Blank_IS/LIPIDS_20230126_0165.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0084.mzML">NP_Pos/Group_05_Blank/LIPIDS_20230126_0084.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0097.mzML">NP_Pos/Group_05_Blank/LIPIDS_20230126_0097.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0110.mzML">NP_Pos/Group_05_Blank/LIPIDS_20230126_0110.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0128.mzML">NP_Pos/Group_05_Blank/LIPIDS_20230126_0128.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0146.mzML">NP_Pos/Group_05_Blank/LIPIDS_20230126_0146.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230126_0164.mzML">NP_Pos/Group_05_Blank/LIPIDS_20230126_0164.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_013.mzML">RP_Neg/Group_01_Control/LIPIDS_20230131_013.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_021.mzML">RP_Neg/Group_01_Control/LIPIDS_20230131_021.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_031.mzML">RP_Neg/Group_01_Control/LIPIDS_20230131_031.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_051.mzML">RP_Neg/Group_01_Control/LIPIDS_20230131_051.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_075.mzML">RP_Neg/Group_01_Control/LIPIDS_20230131_075.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_030.mzML">RP_Neg/Group_02_Barth/LIPIDS_20230131_030.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_036.mzML">RP_Neg/Group_02_Barth/LIPIDS_20230131_036.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_038.mzML">RP_Neg/Group_02_Barth/LIPIDS_20230131_038.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_052.mzML">RP_Neg/Group_02_Barth/LIPIDS_20230131_052.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_058.mzML">RP_Neg/Group_02_Barth/LIPIDS_20230131_058.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_003.mzML">RP_Neg/Group_03_QC_pool/LIPIDS_20230131_003.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_016.mzML">RP_Neg/Group_03_QC_pool/LIPIDS_20230131_016.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_029.mzML">RP_Neg/Group_03_QC_pool/LIPIDS_20230131_029.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_047.mzML">RP_Neg/Group_03_QC_pool/LIPIDS_20230131_047.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_065.mzML">RP_Neg/Group_03_QC_pool/LIPIDS_20230131_065.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_083.mzML">RP_Neg/Group_03_QC_pool/LIPIDS_20230131_083.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_002.mzML">RP_Neg/Group_04_Blank_IS/LIPIDS_20230131_002.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_015.mzML">RP_Neg/Group_04_Blank_IS/LIPIDS_20230131_015.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_028.mzML">RP_Neg/Group_04_Blank_IS/LIPIDS_20230131_028.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_046.mzML">RP_Neg/Group_04_Blank_IS/LIPIDS_20230131_046.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_064.mzML">RP_Neg/Group_04_Blank_IS/LIPIDS_20230131_064.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_082.mzML">RP_Neg/Group_04_Blank_IS/LIPIDS_20230131_082.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_001.mzML">RP_Neg/Group_05_Blank/LIPIDS_20230131_001.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_014.mzML">RP_Neg/Group_05_Blank/LIPIDS_20230131_014.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_027.mzML">RP_Neg/Group_05_Blank/LIPIDS_20230131_027.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_045.mzML">RP_Neg/Group_05_Blank/LIPIDS_20230131_045.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_063.mzML">RP_Neg/Group_05_Blank/LIPIDS_20230131_063.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_081.mzML">RP_Neg/Group_05_Blank/LIPIDS_20230131_081.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_096.mzML">RP_Pos/Group_01_Control/LIPIDS_20230131_096.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_104.mzML">RP_Pos/Group_01_Control/LIPIDS_20230131_104.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_114.mzML">RP_Pos/Group_01_Control/LIPIDS_20230131_114.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_134.mzML">RP_Pos/Group_01_Control/LIPIDS_20230131_134.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_158.mzML">RP_Pos/Group_01_Control/LIPIDS_20230131_158.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_113.mzML">RP_Pos/Group_02_Barth/LIPIDS_20230131_113.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_119.mzML">RP_Pos/Group_02_Barth/LIPIDS_20230131_119.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_121.mzML">RP_Pos/Group_02_Barth/LIPIDS_20230131_121.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_135.mzML">RP_Pos/Group_02_Barth/LIPIDS_20230131_135.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_141.mzML">RP_Pos/Group_02_Barth/LIPIDS_20230131_141.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_086.mzML">RP_Pos/Group_03_QC_pool/LIPIDS_20230131_086.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_099.mzML">RP_Pos/Group_03_QC_pool/LIPIDS_20230131_099.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_112.mzML">RP_Pos/Group_03_QC_pool/LIPIDS_20230131_112.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_130.mzML">RP_Pos/Group_03_QC_pool/LIPIDS_20230131_130.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_148.mzML">RP_Pos/Group_03_QC_pool/LIPIDS_20230131_148.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_166.mzML">RP_Pos/Group_03_QC_pool/LIPIDS_20230131_166.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_085.mzML">RP_Pos/Group_04_Blank_IS/LIPIDS_20230131_085.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_098.mzML">RP_Pos/Group_04_Blank_IS/LIPIDS_20230131_098.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_111.mzML">RP_Pos/Group_04_Blank_IS/LIPIDS_20230131_111.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_129.mzML">RP_Pos/Group_04_Blank_IS/LIPIDS_20230131_129.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_147.mzML">RP_Pos/Group_04_Blank_IS/LIPIDS_20230131_147.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_165.mzML">RP_Pos/Group_04_Blank_IS/LIPIDS_20230131_165.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_084.mzML">RP_Pos/Group_05_Blank/LIPIDS_20230131_084.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_097.mzML">RP_Pos/Group_05_Blank/LIPIDS_20230131_097.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_110.mzML">RP_Pos/Group_05_Blank/LIPIDS_20230131_110.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_128.mzML">RP_Pos/Group_05_Blank/LIPIDS_20230131_128.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_146.mzML">RP_Pos/Group_05_Blank/LIPIDS_20230131_146.mzML</a></li>
+<li> <a href="../not_in_demo.html?kind=mzml&amp;item=LIPIDS_20230131_164.mzML">RP_Pos/Group_05_Blank/LIPIDS_20230131_164.mzML</a></li>
+</ul> </details><br><!-- PROCESSEDDATA -->
+    </div>
+</div>
+<!-- FOOTERBLOCK --><!-- FOOTERBLOCK -->
+
+             <!-- page content END -->
+		    <footer class="pt-5 d-flex justify-content-between">
+			<span><small>
+			    <details>
+				<summary>Copyright &copy; 2024-2026
+				    <a href="https://cfmetabolomics.nl" target="_blank"
+				       rel="noopener noreferrer">Core Facility Metabolomics</a> and 
+				    <a href="https://bioinformaticslaboratory.eu" target="_blank"
+				       rel="noopener noreferrer">Bioinformatics Laboratory</a>.
+				    <!-- (<b>Lipidomics Pipeline</b> on <a href=" https://github.com/EDS-Bioinformatics-Laboratory/ENCORE-Lipidomics-TEMPLATE" target="_blank"
+					 rel="noopener noreferrer">GitHub</a>) -->
+				</summary>
+				<br>
+This File: <code>DEV-EncoreBarth/Data/0_README.html</code><br>
+			    </details>
+			</small></span>
+			<ul class="nav m-0">
+			    <li class="nav-item">
+				<a class="nav-link text-primary" href="#contact" data-bs-toggle='collapse'>Contact</a>
+				<div id="contact" class='collapse'>
+				    <small>
+					<b>Core Facility Metabolomics</b><br>F.M. Vaz<br>M. van Weeghel<br>
+					+31(0)20 566 1918<br>
+					<a href="../not_in_demo.html?kind=email">metabolomics@amsterdamumc.nl</a>
+				    </small>
+				</div>
+			    </li>
+			</ul>
+
+		    </footer>
+
+	</div>
+  </body>
+</html>
