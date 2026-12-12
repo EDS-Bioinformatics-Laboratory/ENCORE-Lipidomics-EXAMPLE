@@ -40,8 +40,9 @@ It is the example in the Quick start guide of the ELT manual.
 The mzML files, the intermediate results of R (`.Rdata`), the peak group lists
 and the statistical output that the pages do not link to are not in this
 repository. Links to them, the links to the vendor RAW files in the internal
-archive and the e-mail links open a page that says where the file can be
-found.
+archive, to the (private) development repository of the statistics pipeline
+and the e-mail links open a page that explains why the link does not work in
+the demo and where the file can be found.
 
 ## Download the complete project
 
