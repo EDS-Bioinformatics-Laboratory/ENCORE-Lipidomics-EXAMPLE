@@ -48,7 +48,6 @@ the demo and where the file can be found.
 
 The complete project, including the mzML files, is in the Zenodo record
 doi:[10.5281/zenodo.24783006](https://doi.org/10.5281/zenodo.24783006).
-This DOI is reserved: the record will be available once it is published.
 The Apptainer image used for the preprocessing is
 doi:[10.5281/zenodo.24717796](https://doi.org/10.5281/zenodo.24717796).
 
